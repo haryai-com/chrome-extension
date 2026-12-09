@@ -20,7 +20,7 @@ AIで画像編集
 ネットショップ、広告、SNS用の動画や写真を、いま見ているページからそのまま作れます。自分のショップでも、仕入れ先の商品ページでも、参考画像のボードでも使えます。
 
 使えるモデル
-動画：Seedance 2.5、Seedance 2.5 Flash、Seedance 2.0、Seedance 2.0 Fast、Seedance 2.0 mini、HappyWan。画像：Seedream 5.5、Nano Banana 2.1、Nano Banana 2、GPT-Image 2.6 Sunburst、GPT-Image 2.6 Flare。お持ちのキーで使えるモデルが表示され、作る前に1本・1枚ごとの料金がわかります。
+動画：Seedance、HappyWan。画像：Seedream、Nano Banana、GPT-Image。お持ちのキーで使えるモデルが表示され、作る前に1本・1枚ごとの料金がわかります。
 
 はじめ方
 1. https://haryai.com/ja/signup で HaryAI のアカウントを作成し、メールを認証すると、お試し用の残高 $0.35 がもらえます。

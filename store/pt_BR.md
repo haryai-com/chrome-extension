@@ -20,7 +20,7 @@ PARA VÍDEOS E FOTOS DE PRODUTO
 Crie vídeos e fotos para sua loja, seus anúncios e suas redes direto da página que você está vendo: sua própria loja, a página de um fornecedor ou um painel de referências.
 
 MODELOS
-Vídeo: Seedance 2.5, Seedance 2.5 Flash, Seedance 2.0, Seedance 2.0 Fast, Seedance 2.0 mini e HappyWan. Imagens: Seedream 5.5, Nano Banana 2.1, Nano Banana 2, GPT-Image 2.6 Sunburst e GPT-Image 2.6 Flare. Você vê os modelos que sua chave pode usar e o preço de cada vídeo ou imagem antes de criar.
+Vídeo: Seedance e HappyWan. Imagens: Seedream, Nano Banana e GPT-Image. Você vê os modelos que sua chave pode usar e o preço de cada vídeo ou imagem antes de criar.
 
 COMO COMEÇAR
 1. Crie uma conta na HaryAI em https://haryai.com/pt-br/signup e confirme seu e-mail: você recebe $0.35 de saldo para testar.

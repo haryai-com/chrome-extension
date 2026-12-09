@@ -20,7 +20,7 @@ AI 修圖
 網路商店、廣告和社群貼文要用的影片和照片，在你正在看的網頁上就能直接做：自己的商店、供應商的商品頁、靈感圖板都可以。
 
 可用的模型
-影片：Seedance 2.5、Seedance 2.5 Flash、Seedance 2.0、Seedance 2.0 Fast、Seedance 2.0 mini和HappyWan。圖片：Seedream 5.5、Nano Banana 2.1、Nano Banana 2、GPT-Image 2.6 Sunburst和GPT-Image 2.6 Flare。擴充功能只會顯示你的 key 能用的模型，生成之前會先告訴你這支影片或這張圖要花多少錢。
+影片：Seedance和HappyWan。圖片：Seedream、Nano Banana和GPT-Image。擴充功能只會顯示你的 key 能用的模型，生成之前會先告訴你這支影片或這張圖要花多少錢。
 
 如何開始
 1. 在 https://haryai.com/zh-hk/signup 建立 HaryAI 帳號並驗證電子郵件，就能獲得 $0.35 的試用餘額。
