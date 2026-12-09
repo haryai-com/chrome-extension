@@ -1,0 +1,81 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HaryAI</title>
+  <link rel="stylesheet" href="ui.css">
+</head>
+<body>
+  <header class="bar">
+    <img src="../icons/icon-32.png" alt="" width="20" height="20">
+    <nav class="tabs" role="tablist">
+      <button type="button" role="tab" data-mode="video" data-i18n="tabVideo"></button>
+      <button type="button" role="tab" data-mode="edit" data-i18n="tabEdit"></button>
+    </nav>
+    <button type="button" id="settings" class="icon" data-i18n-title="settings" aria-label="">⚙</button>
+  </header>
+
+  <main>
+    <section id="nokey" class="card" hidden>
+      <p data-i18n="noKeyTitle"></p>
+      <div class="row">
+        <button type="button" id="addKey" class="primary" data-i18n="addKey"></button>
+        <a id="getKey" target="_blank" rel="noopener" data-i18n="getKey"></a>
+      </div>
+    </section>
+
+    <section id="empty" class="hint" hidden><p data-i18n="pickHint"></p></section>
+
+    <section id="work" hidden>
+      <figure class="picked"><img id="picked" alt=""></figure>
+
+      <div id="presets" class="chips"></div>
+
+      <textarea id="prompt" rows="3"></textarea>
+
+      <div class="grid" id="videoControls">
+        <label><span data-i18n="model"></span><select id="vModel"></select></label>
+        <label><span data-i18n="imageAs"></span>
+          <select id="vRole">
+            <option value="first_frame" data-i18n="asFirstFrame"></option>
+            <option value="reference_image" data-i18n="asReference"></option>
+          </select>
+        </label>
+        <label><span data-i18n="resolution"></span><select id="vRes"></select></label>
+        <label><span data-i18n="duration"></span><select id="vSec"></select></label>
+        <label class="check"><input type="checkbox" id="vAudio"><span data-i18n="sound"></span></label>
+      </div>
+
+      <div class="grid" id="editControls">
+        <label><span data-i18n="model"></span><select id="iModel"></select></label>
+        <label><span data-i18n="size"></span><select id="iSize"></select></label>
+      </div>
+
+      <div class="go">
+        <span id="quote" class="quote"></span>
+        <button type="button" id="submit" class="primary"></button>
+      </div>
+
+      <div id="error" class="error" hidden>
+        <p id="errorText"></p>
+        <div class="row" id="errorActions"></div>
+      </div>
+
+      <div id="progress" class="progress" hidden>
+        <div class="track"><div class="fill"></div></div>
+        <span id="elapsed"></span>
+      </div>
+
+      <section id="result" class="result" hidden>
+        <video id="resultVideo" controls playsinline loop hidden></video>
+        <img id="resultImage" alt="" hidden>
+        <div class="row">
+          <button type="button" id="download" class="secondary" data-i18n="download"></button>
+        </div>
+      </section>
+    </section>
+  </main>
+  <script type="module" src="sidepanel.js"></script>
+</body>
+</html>

@@ -1,0 +1,208 @@
+{
+  "extName": {
+    "message": "HaryAI: de imagem para vídeo"
+  },
+  "extDescription": {
+    "message": "Até 67% de desconto sobre o preço oficial: clique com o botão direito numa imagem da web para fazer um vídeo ou editá-la com IA."
+  },
+  "menuVideo": {
+    "message": "Transformar em vídeo"
+  },
+  "menuEdit": {
+    "message": "Editar esta imagem"
+  },
+  "tabVideo": {
+    "message": "Vídeo"
+  },
+  "tabEdit": {
+    "message": "Editar imagem"
+  },
+  "settings": {
+    "message": "Configurações"
+  },
+  "noKeyTitle": {
+    "message": "Adicione sua chave da HaryAI para começar."
+  },
+  "addKey": {
+    "message": "Adicionar chave"
+  },
+  "getKey": {
+    "message": "Pegar uma chave"
+  },
+  "pickHint": {
+    "message": "Clique com o botão direito em qualquer imagem de uma página e escolha Transformar em vídeo ou Editar esta imagem."
+  },
+  "promptPlaceholderVideo": {
+    "message": "Descreva o movimento ou escolha um acima"
+  },
+  "promptPlaceholderEdit": {
+    "message": "Descreva a mudança ou escolha uma acima"
+  },
+  "presetTurntable": {
+    "message": "Giro 360°"
+  },
+  "promptTurntable": {
+    "message": "O produto gira devagar uma volta completa sobre uma base giratória, luz suave de estúdio, a câmera fica parada. O produto continua exatamente igual."
+  },
+  "presetWear": {
+    "message": "Modelo usando"
+  },
+  "promptWear": {
+    "message": "Uma modelo usa este item e caminha em direção à câmera com luz natural. O item fica exatamente igual ao da imagem."
+  },
+  "presetPushIn": {
+    "message": "Aproximação lenta"
+  },
+  "promptPushIn": {
+    "message": "A câmera se aproxima devagar do objeto, movimento suave e natural, nada mais muda."
+  },
+  "presetLifestyle": {
+    "message": "Cena de uso"
+  },
+  "promptLifestyle": {
+    "message": "O produto em uso numa cena do dia a dia clara e iluminada, luz natural, câmera na mão. O produto fica exatamente igual ao da imagem."
+  },
+  "presetWhite": {
+    "message": "Fundo branco"
+  },
+  "promptWhite": {
+    "message": "Remova o fundo e coloque o produto num fundo branco puro com uma sombra suave. O produto continua exatamente igual."
+  },
+  "presetScene": {
+    "message": "Nova cena"
+  },
+  "promptScene": {
+    "message": "Mantenha o produto exatamente igual e coloque-o numa cena do dia a dia clara e natural que combine com ele."
+  },
+  "presetStudio": {
+    "message": "Foto de estúdio"
+  },
+  "promptStudio": {
+    "message": "Transforme numa foto de produto de estúdio limpa: luz suave e uniforme, fundo cinza-claro infinito, uma sombra suave sob o produto. O produto continua exatamente igual."
+  },
+  "model": {
+    "message": "Modelo"
+  },
+  "imageAs": {
+    "message": "Usar a imagem como"
+  },
+  "asFirstFrame": {
+    "message": "Primeiro quadro"
+  },
+  "asReference": {
+    "message": "Referência"
+  },
+  "resolution": {
+    "message": "Resolução"
+  },
+  "duration": {
+    "message": "Duração"
+  },
+  "secondsN": {
+    "message": "$VALUE$ s",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "sound": {
+    "message": "Com som"
+  },
+  "size": {
+    "message": "Tamanho"
+  },
+  "quote": {
+    "message": "Cerca de $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "makeVideo": {
+    "message": "Criar vídeo"
+  },
+  "makeImage": {
+    "message": "Editar imagem"
+  },
+  "download": {
+    "message": "Baixar"
+  },
+  "errKey": {
+    "message": "A chave foi recusada. Confira nas Configurações."
+  },
+  "errBalance": {
+    "message": "Seu saldo não é suficiente."
+  },
+  "topUp": {
+    "message": "Recarregar"
+  },
+  "errModel": {
+    "message": "Este modelo não está disponível para sua chave agora. Escolha outro."
+  },
+  "errRefused": {
+    "message": "A revisão de conteúdo do modelo recusou. Mude o prompt ou a imagem."
+  },
+  "errCopyright": {
+    "message": "Recusado por possível conteúdo protegido por direitos autorais. Mude o prompt ou a imagem."
+  },
+  "errImage": {
+    "message": "O modelo não conseguiu ler esta imagem."
+  },
+  "allowSite": {
+    "message": "Permitir imagens de $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "errBusy": {
+    "message": "O serviço está ocupado. Tente de novo em instantes."
+  },
+  "errSuspended": {
+    "message": "Esta conta está suspensa. Escreva para support@haryai.com."
+  },
+  "errShape": {
+    "message": "Esta imagem é alta ou larga demais para vídeo (precisa estar entre 2:5 e 5:2)."
+  },
+  "errNoImage": {
+    "message": "Não foi possível ler esta imagem."
+  },
+  "errFailed": {
+    "message": "Não deu certo: $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "optKeyLabel": {
+    "message": "Sua chave da HaryAI"
+  },
+  "optSave": {
+    "message": "Salvar"
+  },
+  "optRemove": {
+    "message": "Remover"
+  },
+  "optSaved": {
+    "message": "Salva. A chave funciona."
+  },
+  "optBad": {
+    "message": "Esta chave foi recusada."
+  },
+  "optNet": {
+    "message": "Não foi possível conectar à HaryAI. Confira sua conexão e tente de novo."
+  },
+  "optPrivacy": {
+    "message": "A chave fica neste navegador e só é enviada para api.haryai.com."
+  },
+  "optGetKey": {
+    "message": "Pegue sua chave no seu Painel da HaryAI"
+  },
+  "optSignup": {
+    "message": "Novo na HaryAI? Crie uma conta"
+  }
+}

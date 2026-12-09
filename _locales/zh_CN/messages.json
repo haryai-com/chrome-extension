@@ -1,0 +1,208 @@
+{
+  "extName": {
+    "message": "HaryAI 一键成片"
+  },
+  "extDescription": {
+    "message": "AI 视频官方价 33折起。在网页上右键点击任意图片，就能把它做成视频，或者用 AI 修图。"
+  },
+  "menuVideo": {
+    "message": "把这张图做成视频"
+  },
+  "menuEdit": {
+    "message": "修改这张图"
+  },
+  "tabVideo": {
+    "message": "视频"
+  },
+  "tabEdit": {
+    "message": "修图"
+  },
+  "settings": {
+    "message": "设置"
+  },
+  "noKeyTitle": {
+    "message": "填写 HaryAI 的 key 就能开始使用。"
+  },
+  "addKey": {
+    "message": "填写 key"
+  },
+  "getKey": {
+    "message": "获取 key"
+  },
+  "pickHint": {
+    "message": "在网页上右键点击任意一张图片，选择「把这张图做成视频」或「修改这张图」。"
+  },
+  "promptPlaceholderVideo": {
+    "message": "描述你想要的动作，或者从上面选一个"
+  },
+  "promptPlaceholderEdit": {
+    "message": "描述你想怎么改，或者从上面选一个"
+  },
+  "presetTurntable": {
+    "message": "360 度展示"
+  },
+  "promptTurntable": {
+    "message": "商品放在转台上缓慢旋转一整圈，柔和的影棚灯光，镜头保持不动。商品外观保持原样。"
+  },
+  "presetWear": {
+    "message": "模特上身"
+  },
+  "promptWear": {
+    "message": "模特穿戴着这件商品，在自然光下朝镜头走来。商品外观和图片里完全一致。"
+  },
+  "presetPushIn": {
+    "message": "镜头缓推"
+  },
+  "promptPushIn": {
+    "message": "镜头缓慢推近主体，动作自然柔和，其他内容都不变。"
+  },
+  "presetLifestyle": {
+    "message": "使用场景"
+  },
+  "promptLifestyle": {
+    "message": "在明亮的日常场景里使用这件商品，自然光，手持镜头。商品外观和图片里完全一致。"
+  },
+  "presetWhite": {
+    "message": "白底图"
+  },
+  "promptWhite": {
+    "message": "去掉背景，把商品放在纯白背景上，加一点柔和的阴影。商品外观保持原样。"
+  },
+  "presetScene": {
+    "message": "换个场景"
+  },
+  "promptScene": {
+    "message": "商品保持原样，把它放进一个适合它的明亮自然的生活场景里。"
+  },
+  "presetStudio": {
+    "message": "棚拍效果"
+  },
+  "promptStudio": {
+    "message": "改成干净的棚拍商品图：柔和均匀的光线，浅灰色无缝背景，商品下方有自然的阴影。商品外观保持原样。"
+  },
+  "model": {
+    "message": "模型"
+  },
+  "imageAs": {
+    "message": "图片用作"
+  },
+  "asFirstFrame": {
+    "message": "首帧"
+  },
+  "asReference": {
+    "message": "参考图"
+  },
+  "resolution": {
+    "message": "分辨率"
+  },
+  "duration": {
+    "message": "时长"
+  },
+  "secondsN": {
+    "message": "$VALUE$ 秒",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "sound": {
+    "message": "带声音"
+  },
+  "size": {
+    "message": "尺寸"
+  },
+  "quote": {
+    "message": "约 $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "makeVideo": {
+    "message": "生成视频"
+  },
+  "makeImage": {
+    "message": "开始修图"
+  },
+  "download": {
+    "message": "下载"
+  },
+  "errKey": {
+    "message": "key 无效，请在设置里检查。"
+  },
+  "errBalance": {
+    "message": "余额不足。"
+  },
+  "topUp": {
+    "message": "去充值"
+  },
+  "errModel": {
+    "message": "你的 key 现在用不了这个模型，请换一个。"
+  },
+  "errRefused": {
+    "message": "没有通过模型的内容审核，请修改提示词或换一张图。"
+  },
+  "errCopyright": {
+    "message": "可能涉及版权，被拒绝了。请修改提示词或换一张图。"
+  },
+  "errImage": {
+    "message": "模型读取不到这张图片。"
+  },
+  "allowSite": {
+    "message": "允许读取 $VALUE$ 的图片",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "errBusy": {
+    "message": "服务繁忙，请稍后再试。"
+  },
+  "errSuspended": {
+    "message": "这个账户已被停用，请联系 support@haryai.com。"
+  },
+  "errShape": {
+    "message": "这张图太长或太宽，做不了视频（宽高比要在 2:5 到 5:2 之间）。"
+  },
+  "errNoImage": {
+    "message": "读取不到这张图片。"
+  },
+  "errFailed": {
+    "message": "没有成功：$VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "optKeyLabel": {
+    "message": "你的 HaryAI key"
+  },
+  "optSave": {
+    "message": "保存"
+  },
+  "optRemove": {
+    "message": "删除"
+  },
+  "optSaved": {
+    "message": "已保存，key 可以正常使用。"
+  },
+  "optBad": {
+    "message": "这个 key 无效。"
+  },
+  "optNet": {
+    "message": "连接不上 HaryAI，请检查网络后重试。"
+  },
+  "optPrivacy": {
+    "message": "key 只保存在这个浏览器里，只会发送到 api.haryai.com。"
+  },
+  "optGetKey": {
+    "message": "在 HaryAI 的账户页获取 key"
+  },
+  "optSignup": {
+    "message": "还没有账户？创建一个"
+  }
+}

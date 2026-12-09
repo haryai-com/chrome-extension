@@ -1,0 +1,10 @@
+{
+  "name": "haryai-chrome-extension",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "fixture": "curl -s https://api.haryai.com/v1/models -H \"Authorization: Bearer $HARYAI_KEY\" | node -e \"let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{const d=JSON.parse(s);d.data=d.data.filter(m=>m.kind==='video'||m.kind==='image');require('fs').writeFileSync('test/models.fixture.json',JSON.stringify(d,null,1))})\"",
+    "zip": "rm -f haryai-extension.zip && zip -qr haryai-extension.zip manifest.json _locales icons src"
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "extName": {
+    "message": "HaryAI: Image to Video"
+  },
+  "extDescription": {
+    "message": "Up to 67% off official prices: right-click any image on the web to turn it into a video or edit it with AI."
+  },
+  "menuVideo": {
+    "message": "Make it a video"
+  },
+  "menuEdit": {
+    "message": "Edit this image"
+  },
+  "tabVideo": {
+    "message": "Video"
+  },
+  "tabEdit": {
+    "message": "Edit image"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "noKeyTitle": {
+    "message": "Add your HaryAI key to start."
+  },
+  "addKey": {
+    "message": "Add key"
+  },
+  "getKey": {
+    "message": "Get a key"
+  },
+  "pickHint": {
+    "message": "Right-click any image on a web page and choose Make it a video or Edit this image."
+  },
+  "promptPlaceholderVideo": {
+    "message": "Describe the motion, or pick one above"
+  },
+  "promptPlaceholderEdit": {
+    "message": "Describe the change, or pick one above"
+  },
+  "presetTurntable": {
+    "message": "Turntable"
+  },
+  "promptTurntable": {
+    "message": "The product turns slowly through a full 360 degrees on a turntable, soft studio light, the camera stays still. Keep the product exactly as it is."
+  },
+  "presetWear": {
+    "message": "Model wears it"
+  },
+  "promptWear": {
+    "message": "A model wears or carries this item and walks toward the camera in natural daylight. The item looks exactly as in the image."
+  },
+  "presetPushIn": {
+    "message": "Slow push-in"
+  },
+  "promptPushIn": {
+    "message": "The camera pushes in slowly toward the subject, gentle natural motion, nothing else changes."
+  },
+  "presetLifestyle": {
+    "message": "Lifestyle scene"
+  },
+  "promptLifestyle": {
+    "message": "The product in use in a bright everyday scene that suits it, natural light, handheld camera. The product looks exactly as in the image."
+  },
+  "presetWhite": {
+    "message": "White background"
+  },
+  "promptWhite": {
+    "message": "Remove the background and put the product on a pure white background with a soft shadow. Keep the product exactly as it is."
+  },
+  "presetScene": {
+    "message": "New scene"
+  },
+  "promptScene": {
+    "message": "Keep the product exactly as it is and place it in a bright, natural lifestyle scene that suits it."
+  },
+  "presetStudio": {
+    "message": "Studio shot"
+  },
+  "promptStudio": {
+    "message": "Turn this into a clean studio product photo: soft even light, a light grey seamless backdrop, a gentle shadow under the product. Keep the product exactly as it is."
+  },
+  "model": {
+    "message": "Model"
+  },
+  "imageAs": {
+    "message": "Use the image as"
+  },
+  "asFirstFrame": {
+    "message": "First frame"
+  },
+  "asReference": {
+    "message": "Reference"
+  },
+  "resolution": {
+    "message": "Resolution"
+  },
+  "duration": {
+    "message": "Length"
+  },
+  "secondsN": {
+    "message": "$VALUE$ s",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "sound": {
+    "message": "Sound"
+  },
+  "size": {
+    "message": "Size"
+  },
+  "quote": {
+    "message": "About $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "makeVideo": {
+    "message": "Make video"
+  },
+  "makeImage": {
+    "message": "Edit image"
+  },
+  "download": {
+    "message": "Download"
+  },
+  "errKey": {
+    "message": "The key was refused. Check it in settings."
+  },
+  "errBalance": {
+    "message": "Your balance is too low for this."
+  },
+  "topUp": {
+    "message": "Top up"
+  },
+  "errModel": {
+    "message": "This model isn't available to your key right now. Pick another one."
+  },
+  "errRefused": {
+    "message": "The model's content review turned this down. Change the prompt or the image."
+  },
+  "errCopyright": {
+    "message": "Turned down as possible copyrighted content. Change the prompt or the image."
+  },
+  "errImage": {
+    "message": "The model couldn't read this image."
+  },
+  "allowSite": {
+    "message": "Allow images from $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "errBusy": {
+    "message": "The service is busy. Try again in a moment."
+  },
+  "errSuspended": {
+    "message": "This account is suspended. Write to support@haryai.com."
+  },
+  "errShape": {
+    "message": "This image is too tall or too wide for video (it must be between 2:5 and 5:2)."
+  },
+  "errNoImage": {
+    "message": "This image couldn't be read."
+  },
+  "errFailed": {
+    "message": "It didn't work: $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "optKeyLabel": {
+    "message": "Your HaryAI key"
+  },
+  "optSave": {
+    "message": "Save"
+  },
+  "optRemove": {
+    "message": "Remove"
+  },
+  "optSaved": {
+    "message": "Saved. The key works."
+  },
+  "optBad": {
+    "message": "This key was refused."
+  },
+  "optNet": {
+    "message": "Couldn't reach HaryAI. Check your connection and try again."
+  },
+  "optPrivacy": {
+    "message": "The key stays in this browser and is sent only to api.haryai.com."
+  },
+  "optGetKey": {
+    "message": "Get your key on your HaryAI dashboard"
+  },
+  "optSignup": {
+    "message": "New to HaryAI? Create an account"
+  }
+}

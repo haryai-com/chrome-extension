@@ -1,0 +1,208 @@
+{
+  "extName": {
+    "message": "HaryAI 一鍵成片"
+  },
+  "extDescription": {
+    "message": "AI 影片官方價 33折起。喺網頁上對住任何一張圖撳右鍵，就可以將佢變成影片，或者用 AI 改圖。"
+  },
+  "menuVideo": {
+    "message": "將呢張圖變成影片"
+  },
+  "menuEdit": {
+    "message": "修改呢張圖"
+  },
+  "tabVideo": {
+    "message": "影片"
+  },
+  "tabEdit": {
+    "message": "改圖"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "noKeyTitle": {
+    "message": "填入 HaryAI 嘅 key 就可以開始用。"
+  },
+  "addKey": {
+    "message": "填入 key"
+  },
+  "getKey": {
+    "message": "攞 key"
+  },
+  "pickHint": {
+    "message": "喺網頁上對住任何一張圖撳右鍵，揀「將呢張圖變成影片」或者「修改呢張圖」。"
+  },
+  "promptPlaceholderVideo": {
+    "message": "寫低想要嘅動作，或者喺上面揀一個"
+  },
+  "promptPlaceholderEdit": {
+    "message": "寫低想點改，或者喺上面揀一個"
+  },
+  "presetTurntable": {
+    "message": "360 度展示"
+  },
+  "promptTurntable": {
+    "message": "商品放在轉台上緩慢旋轉一整圈，柔和的影棚燈光，鏡頭保持不動。商品外觀保持原樣。"
+  },
+  "presetWear": {
+    "message": "模特兒上身"
+  },
+  "promptWear": {
+    "message": "模特兒穿戴這件商品，在自然光下朝鏡頭走來。商品外觀和圖片完全一致。"
+  },
+  "presetPushIn": {
+    "message": "鏡頭慢推"
+  },
+  "promptPushIn": {
+    "message": "鏡頭緩慢推近主體，動作自然柔和，其他內容不變。"
+  },
+  "presetLifestyle": {
+    "message": "使用場景"
+  },
+  "promptLifestyle": {
+    "message": "在明亮的日常場景中使用這件商品，自然光，手持鏡頭。商品外觀和圖片完全一致。"
+  },
+  "presetWhite": {
+    "message": "白底圖"
+  },
+  "promptWhite": {
+    "message": "去掉背景，將商品放在純白背景上，加上柔和陰影。商品外觀保持原樣。"
+  },
+  "presetScene": {
+    "message": "換個場景"
+  },
+  "promptScene": {
+    "message": "商品保持原樣，放進一個適合它的明亮自然生活場景。"
+  },
+  "presetStudio": {
+    "message": "影樓效果"
+  },
+  "promptStudio": {
+    "message": "改成乾淨的影棚商品照：柔和均勻的光線，淺灰色無縫背景，商品下方有自然陰影。商品外觀保持原樣。"
+  },
+  "model": {
+    "message": "模型"
+  },
+  "imageAs": {
+    "message": "張圖用作"
+  },
+  "asFirstFrame": {
+    "message": "第一格"
+  },
+  "asReference": {
+    "message": "參考圖"
+  },
+  "resolution": {
+    "message": "解像度"
+  },
+  "duration": {
+    "message": "長度"
+  },
+  "secondsN": {
+    "message": "$VALUE$ 秒",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "sound": {
+    "message": "有聲"
+  },
+  "size": {
+    "message": "尺寸"
+  },
+  "quote": {
+    "message": "大約 $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "makeVideo": {
+    "message": "整影片"
+  },
+  "makeImage": {
+    "message": "開始改圖"
+  },
+  "download": {
+    "message": "下載"
+  },
+  "errKey": {
+    "message": "key 用唔到，請去設定檢查。"
+  },
+  "errBalance": {
+    "message": "餘額唔夠。"
+  },
+  "topUp": {
+    "message": "增值"
+  },
+  "errModel": {
+    "message": "你個 key 而家用唔到呢個模型，請揀第二個。"
+  },
+  "errRefused": {
+    "message": "過唔到模型嘅內容審核，請改提示詞或者換張圖。"
+  },
+  "errCopyright": {
+    "message": "可能涉及版權，被拒絕咗。請改提示詞或者換張圖。"
+  },
+  "errImage": {
+    "message": "模型讀唔到呢張圖。"
+  },
+  "allowSite": {
+    "message": "允許讀取 $VALUE$ 嘅圖片",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "errBusy": {
+    "message": "而家太多人用，請等陣再試。"
+  },
+  "errSuspended": {
+    "message": "呢個帳戶已經停用，請電郵 support@haryai.com。"
+  },
+  "errShape": {
+    "message": "呢張圖太長或者太闊，做唔到影片（闊高比要喺 2:5 至 5:2 之間）。"
+  },
+  "errNoImage": {
+    "message": "讀唔到呢張圖。"
+  },
+  "errFailed": {
+    "message": "唔成功：$VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "optKeyLabel": {
+    "message": "你嘅 HaryAI key"
+  },
+  "optSave": {
+    "message": "儲存"
+  },
+  "optRemove": {
+    "message": "刪除"
+  },
+  "optSaved": {
+    "message": "已儲存，key 用得。"
+  },
+  "optBad": {
+    "message": "呢個 key 用唔到。"
+  },
+  "optNet": {
+    "message": "連唔到 HaryAI，請檢查網絡再試。"
+  },
+  "optPrivacy": {
+    "message": "key 只會存喺呢個瀏覽器，亦只會傳去 api.haryai.com。"
+  },
+  "optGetKey": {
+    "message": "去 HaryAI 我的帳戶攞 key"
+  },
+  "optSignup": {
+    "message": "未有帳戶？開個帳戶"
+  }
+}

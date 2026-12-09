@@ -1,0 +1,1847 @@
+{
+ "data": [
+  {
+   "api": "ark",
+   "bestFor": "The previous generation's finished videos, up to 1080p, 4 to 15 seconds.",
+   "billing": {
+    "officialPerMillionTokens": {
+     "1080p": {
+      "noRef": 7.7,
+      "withRef": 4.7
+     },
+     "480p": {
+      "noRef": 7,
+      "withRef": 4.3
+     },
+     "720p": {
+      "noRef": 7,
+      "withRef": 4.3
+     }
+    },
+    "share": 0.88,
+    "sizes": {
+     "1080p": [
+      1920,
+      1080
+     ],
+     "480p": [
+      864,
+      496
+     ],
+     "720p": [
+      1280,
+      720
+     ]
+    },
+    "tokensPerSecond": {
+     "1080p": 48600,
+     "480p": 10044,
+     "720p": 21600
+    }
+   },
+   "created": 1626777600,
+   "discountPercent": 12,
+   "display_name": "Seedance 2.0",
+   "draft": false,
+   "id": "doubao-seedance-2-0-260128",
+   "kind": "video",
+   "model_type": "video",
+   "name": "Seedance 2.0",
+   "object": "model",
+   "officialPrice": {
+    "perSecond": {
+     "1080p": 0.3742,
+     "480p": 0.07031,
+     "720p": 0.1512
+    },
+    "unit": "USD per second of 16:9 output, no reference video"
+   },
+   "options": {
+    "duration_seconds": [
+     {
+      "value": "4"
+     },
+     {
+      "value": "5"
+     },
+     {
+      "value": "6"
+     },
+     {
+      "value": "7"
+     },
+     {
+      "value": "8"
+     },
+     {
+      "value": "9"
+     },
+     {
+      "value": "10"
+     },
+     {
+      "value": "11"
+     },
+     {
+      "value": "12"
+     },
+     {
+      "value": "13"
+     },
+     {
+      "value": "14"
+     },
+     {
+      "value": "15"
+     }
+    ],
+    "resolution": [
+     {
+      "value": "480p"
+     },
+     {
+      "value": "720p"
+     },
+     {
+      "value": "1080p"
+     }
+    ]
+   },
+   "owned_by": "bytedance",
+   "price": {
+    "perSecond": {
+     "1080p": 0.3293,
+     "480p": 0.06187,
+     "720p": 0.1331
+    },
+    "unit": "USD per second of 16:9 output, no reference video"
+   },
+   "references": {
+    "audio": 3,
+    "image": 9,
+    "seconds": 15,
+    "video": 3
+   },
+   "resolutions": [
+    "480p",
+    "720p",
+    "1080p"
+   ],
+   "seconds": {
+    "max": 15,
+    "min": 4
+   },
+   "supported_endpoint_types": [
+    "openai-video"
+   ]
+  },
+  {
+   "bestFor": "Images with readable text (cards, posters, UI, logos, icons), editing an existing image, and 4K.",
+   "created": 1626777600,
+   "dialect": "aspect",
+   "discountPercent": 50,
+   "display_name": "Nano Banana 2.1",
+   "id": "gemini-nano-banana-2.1",
+   "kind": "image",
+   "model_type": "image",
+   "name": "Nano Banana 2.1",
+   "object": "model",
+   "officialPrice": {
+    "perImage": {
+     "1K": 0.0336,
+     "2K": 0.0504,
+     "4K": 0.1134
+    },
+    "perReferenceImage": 0,
+    "unit": "USD per output image"
+   },
+   "owned_by": "google",
+   "price": {
+    "perImage": {
+     "1K": 0.0168,
+     "2K": 0.0252,
+     "4K": 0.0567
+    },
+    "perReferenceImage": 0,
+    "unit": "USD per output image"
+   },
+   "sizes": [
+    "1K",
+    "2K",
+    "4K"
+   ],
+   "supported_endpoint_types": [
+    "image-generation",
+    "gemini",
+    "openai"
+   ]
+  },
+  {
+   "bestFor": "Fast GPT images for trying ideas and quick edits; Sunburst for the final picture.",
+   "created": 1626777600,
+   "dialect": "openai",
+   "discountPercent": 30,
+   "display_name": "GPT-Image 2.6 Flare",
+   "id": "gpt-image-2.6-flare",
+   "kind": "image",
+   "model_type": "image",
+   "name": "GPT-Image 2.6 Flare",
+   "object": "model",
+   "officialPrice": {
+    "perImage": {
+     "1K": 0.05268,
+     "2K": 0.107,
+     "4K": 0.107
+    },
+    "perReferenceImage": 0,
+    "unit": "USD per high-quality output image, about: billed by the tokens each image uses (size, quality, content); low quality about half"
+   },
+   "owned_by": "openai",
+   "price": {
+    "perImage": {
+     "1K": 0.03688,
+     "2K": 0.07493,
+     "4K": 0.07493
+    },
+    "perReferenceImage": 0,
+    "unit": "USD per high-quality output image, about: billed by the tokens each image uses (size, quality, content); low quality about half"
+   },
+   "sizes": [
+    "1K",
+    "2K",
+    "4K"
+   ],
+   "supported_endpoint_types": [
+    "image-generation",
+    "openai"
+   ]
+  },
+  {
+   "api": "ark",
+   "bestFor": "The same model with fewer content limits (for example real people's faces), at a smaller discount.",
+   "billing": {
+    "officialPerMillionTokens": {
+     "480p": {
+      "noRef": 5.6,
+      "withRef": 3.3
+     },
+     "720p": {
+      "noRef": 5.6,
+      "withRef": 3.3
+     }
+    },
+    "share": 0.6,
+    "sizes": {
+     "480p": [
+      864,
+      496
+     ],
+     "720p": [
+      1280,
+      720
+     ]
+    },
+    "tokensPerSecond": {
+     "480p": 10044,
+     "720p": 21600
+    }
+   },
+   "created": 1626777600,
+   "discountPercent": 40,
+   "display_name": "Seedance 2.0 Fast Unlock",
+   "draft": false,
+   "id": "dreamina-seedance-2-0-fast-260128",
+   "kind": "video",
+   "model_type": "video",
+   "name": "Seedance 2.0 Fast Unlock",
+   "object": "model",
+   "officialPrice": {
+    "perSecond": {
+     "480p": 0.05625,
+     "720p": 0.121
+    },
+    "unit": "USD per second of 16:9 output, no reference video"
+   },
+   "options": {
+    "duration_seconds": [
+     {
+      "value": "4"
+     },
+     {
+      "value": "5"
+     },
+     {
+      "value": "6"
+     },
+     {
+      "value": "7"
+     },
+     {
+      "value": "8"
+     },
+     {
+      "value": "9"
+     },
+     {
+      "value": "10"
+     },
+     {
+      "value": "11"
+     },
+     {
+      "value": "12"
+     },
+     {
+      "value": "13"
+     },
+     {
+      "value": "14"
+     },
+     {
+      "value": "15"
+     }
+    ],
+    "resolution": [
+     {
+      "value": "480p"
+     },
+     {
+      "value": "720p"
+     }
+    ]
+   },
+   "owned_by": "bytedance",
+   "price": {
+    "perSecond": {
+     "480p": 0.03375,
+     "720p": 0.07258
+    },
+    "unit": "USD per second of 16:9 output, no reference video"
+   },
+   "references": {
+    "audio": 3,
+    "image": 9,
+    "seconds": 15,
+    "video": 3
+   },
+   "resolutions": [
+    "480p",
+    "720p"
+   ],
+   "seconds": {
+    "max": 15,
+    "min": 4
+   },
+   "supported_endpoint_types": [
+    "openai-video"
+   ]
+  },
+  {
+   "api": "ark",
+   "bestFor": "Finished videos, up to 1080p, with sound; from text, images, a first and last frame or a reference video.",
+   "billing": {
+    "officialPerMillionTokens": {
+     "1080p": {
+      "noRef": 11.7,
+      "withRef": 7
+     },
+     "480p": {
+      "noRef": 10.7,
+      "withRef": 6.4
+     },
+     "720p": {
+      "noRef": 10.7,
+      "withRef": 6.4
+     }
+    },
+    "share": 0.88,
+    "sizes": {
+     "1080p": [
+      1920,
+      1080
+     ],
+     "480p": [
+      854,
+      480
+     ],
+     "720p": [
+      1280,
+      720
+     ]
+    },
+    "tokensPerSecond": {
+     "1080p": 48600,
+     "480p": 9607.5,
+     "720p": 21600
+    }
+   },
+   "created": 1626777600,
+   "discountPercent": 12,
+   "display_name": "Seedance 2.5",
+   "draft": true,
+   "id": "doubao-seedance-2-5-260628",
+   "kind": "video",
+   "model_type": "video",
+   "name": "Seedance 2.5",
+   "object": "model",
+   "officialPrice": {
+    "perSecond": {
+     "1080p": 0.5686,
+     "480p": 0.1028,
+     "720p": 0.2311
+    },
+    "unit": "USD per second of 16:9 output, no reference video"
+   },
+   "options": {
+    "duration_seconds": [
+     {
+      "value": "4"
+     },
+     {
+      "value": "5"
+     },
+     {
+      "value": "6"
+     },
+     {
+      "value": "7"
+     },
+     {
+      "value": "8"
+     },
+     {
+      "value": "9"
+     },
+     {
+      "value": "10"
+     },
+     {
+      "value": "11"
+     },
+     {
+      "value": "12"
+     },
+     {
+      "value": "13"
+     },
+     {
+      "value": "14"
+     },
+     {
+      "value": "15"
+     },
+     {
+      "value": "16"
+     },
+     {
+      "value": "17"
+     },
+     {
+      "value": "18"
+     },
+     {
+      "value": "19"
+     },
+     {
+      "value": "20"
+     },
+     {
+      "value": "21"
+     },
+     {
+      "value": "22"
+     },
+     {
+      "value": "23"
+     },
+     {
+      "value": "24"
+     },
+     {
+      "value": "25"
+     },
+     {
+      "value": "26"
+     },
+     {
+      "value": "27"
+     },
+     {
+      "value": "28"
+     },
+     {
+      "value": "29"
+     },
+     {
+      "value": "30"
+     }
+    ],
+    "resolution": [
+     {
+      "value": "480p"
+     },
+     {
+      "value": "720p"
+     },
+     {
+      "value": "1080p"
+     }
+    ]
+   },
+   "owned_by": "bytedance",
+   "price": {
+    "perSecond": {
+     "1080p": 0.5004,
+     "480p": 0.09046,
+     "720p": 0.2034
+    },
+    "unit": "USD per second of 16:9 output, no reference video"
+   },
+   "references": {
+    "audio": 10,
+    "image": 30,
+    "seconds": 30,
+    "video": 10
+   },
+   "resolutions": [
+    "480p",
+    "720p",
+    "1080p"
+   ],
+   "seconds": {
+    "max": 30,
+    "min": 4
+   },
+   "supported_endpoint_types": [
+    "openai-video"
+   ]
+  },
+  {
+   "api": "dashscope",
+   "bestFor": "Long takes up to 45 seconds with sound, from text, images, a first and last frame or reference videos; also edits or extends a video.",
+   "billing": {
+    "inputVideoSeconds": "billed like output seconds",
+    "share": 0.92
+   },
+   "created": 1626777600,
+   "discountPercent": 8,
+   "display_name": "HappyWan",
+   "draft": false,
+   "id": "happywan",
+   "kind": "video",
+   "model_type": "video",
+   "name": "HappyWan",
+   "object": "model",
+   "officialPrice": {
+    "perSecond": {
+     "1080p": 0.2,
+     "480p": 0.05,
+     "720p": 0.1
+    },
+    "unit": "USD per second of output, and per second of any input video"
+   },
+   "options": {
+    "duration_seconds": [
+     {
+      "value": "2"
+     },
+     {
+      "value": "3"
+     },
+     {
+      "value": "4"
+     },
+     {
+      "value": "5"
+     },
+     {
+      "value": "6"
+     },
+     {
+      "value": "7"
+     },
+     {
+      "value": "8"
+     },
+     {
+      "value": "9"
+     },
+     {
+      "value": "10"
+     },
+     {
+      "value": "11"
+     },
+     {
+      "value": "12"
+     },
+     {
+      "value": "13"
+     },
+     {
+      "value": "14"
+     },
+     {
+      "value": "15"
+     },
+     {
+      "value": "16"
+     },
+     {
+      "value": "17"
+     },
+     {
+      "value": "18"
+     },
+     {
+      "value": "19"
+     },
+     {
+      "value": "20"
+     },
+     {
+      "value": "21"
+     },
+     {
+      "value": "22"
+     },
+     {
+      "value": "23"
+     },
+     {
+      "value": "24"
+     },
+     {
+      "value": "25"
+     },
+     {
+      "value": "26"
+     },
+     {
+      "value": "27"
+     },
+     {
+      "value": "28"
+     },
+     {
+      "value": "29"
+     },
+     {
+      "value": "30"
+     },
+     {
+      "value": "31"
+     },
+     {
+      "value": "32"
+     },
+     {
+      "value": "33"
+     },
+     {
+      "value": "34"
+     },
+     {
+      "value": "35"
+     },
+     {
+      "value": "36"
+     },
+     {
+      "value": "37"
+     },
+     {
+      "value": "38"
+     },
+     {
+      "value": "39"
+     },
+     {
+      "value": "40"
+     },
+     {
+      "value": "41"
+     },
+     {
+      "value": "42"
+     },
+     {
+      "value": "43"
+     },
+     {
+      "value": "44"
+     },
+     {
+      "value": "45"
+     }
+    ],
+    "resolution": [
+     {
+      "value": "480p"
+     },
+     {
+      "value": "720p"
+     },
+     {
+      "value": "1080p"
+     }
+    ]
+   },
+   "owned_by": "alibaba",
+   "price": {
+    "perSecond": {
+     "1080p": 0.184,
+     "480p": 0.046,
+     "720p": 0.092
+    },
+    "unit": "USD per second of output, and per second of any input video"
+   },
+   "references": {
+    "audio": 10,
+    "image": 50,
+    "seconds": 45,
+    "video": 10
+   },
+   "resolutions": [
+    "480p",
+    "720p",
+    "1080p"
+   ],
+   "seconds": {
+    "max": 45,
+    "min": 2
+   },
+   "supported_endpoint_types": [
+    "openai-video"
+   ]
+  },
+  {
+   "bestFor": "Detailed, realistic pictures and edits that must keep the rest of the image the same; up to 4K.",
+   "created": 1626777600,
+   "dialect": "openai",
+   "discountPercent": 30,
+   "display_name": "GPT-Image 2.6 Sunburst",
+   "id": "gpt-image-2.6-sunburst",
+   "kind": "image",
+   "model_type": "image",
+   "name": "GPT-Image 2.6 Sunburst",
+   "object": "model",
+   "officialPrice": {
+    "perImage": {
+     "1K": 0.05268,
+     "2K": 0.107,
+     "4K": 0.107
+    },
+    "perReferenceImage": 0,
+    "unit": "USD per high-quality output image, about: billed by the tokens each image uses (size, quality, content); low quality about half"
+   },
+   "owned_by": "openai",
+   "price": {
+    "perImage": {
+     "1K": 0.03688,
+     "2K": 0.07493,
+     "4K": 0.07493
+    },
+    "perReferenceImage": 0,
+    "unit": "USD per high-quality output image, about: billed by the tokens each image uses (size, quality, content); low quality about half"
+   },
+   "sizes": [
+    "1K",
+    "2K",
+    "4K"
+   ],
+   "supported_endpoint_types": [
+    "image-generation",
+    "openai"
+   ]
+  },
+  {
+   "api": "ark",
+   "bestFor": "The same model with fewer content limits (for example real people's faces), at a smaller discount.",
+   "billing": {
+    "officialPerMillionTokens": {
+     "480p": {
+      "noRef": 3.5,
+      "withRef": 2.1
+     },
+     "720p": {
+      "noRef": 3.5,
+      "withRef": 2.1
+     }
+    },
+    "share": 0.5,
+    "sizes": {
+     "480p": [
+      864,
+      496
+     ],
+     "720p": [
+      1280,
+      720
+     ]
+    },
+    "tokensPerSecond": {
+     "480p": 10044,
+     "720p": 21600
+    }
+   },
+   "created": 1626777600,
+   "discountPercent": 50,
+   "display_name": "Seedance 2.0 mini Unlock",
+   "draft": false,
+   "id": "dreamina-seedance-2-0-mini-260615",
+   "kind": "video",
+   "model_type": "video",
+   "name": "Seedance 2.0 mini Unlock",
+   "object": "model",
+   "officialPrice": {
+    "perSecond": {
+     "480p": 0.03515,
+     "720p": 0.0756
+    },
+    "unit": "USD per second of 16:9 output, no reference video"
+   },
+   "options": {
+    "duration_seconds": [
+     {
+      "value": "4"
+     },
+     {
+      "value": "5"
+     },
+     {
+      "value": "6"
+     },
+     {
+      "value": "7"
+     },
+     {
+      "value": "8"
+     },
+     {
+      "value": "9"
+     },
+     {
+      "value": "10"
+     },
+     {
+      "value": "11"
+     },
+     {
+      "value": "12"
+     },
+     {
+      "value": "13"
+     },
+     {
+      "value": "14"
+     },
+     {
+      "value": "15"
+     }
+    ],
+    "resolution": [
+     {
+      "value": "480p"
+     },
+     {
+      "value": "720p"
+     }
+    ]
+   },
+   "owned_by": "bytedance",
+   "price": {
+    "perSecond": {
+     "480p": 0.01758,
+     "720p": 0.0378
+    },
+    "unit": "USD per second of 16:9 output, no reference video"
+   },
+   "references": {
+    "audio": 3,
+    "image": 9,
+    "seconds": 15,
+    "video": 3
+   },
+   "resolutions": [
+    "480p",
+    "720p"
+   ],
+   "seconds": {
+    "max": 15,
+    "min": 4
+   },
+   "supported_endpoint_types": [
+    "openai-video"
+   ]
+  },
+  {
+   "api": "ark",
+   "bestFor": "The same model with fewer content limits (for example real people's faces), at a smaller discount.",
+   "billing": {
+    "officialPerMillionTokens": {
+     "1080p": {
+      "noRef": 11.7,
+      "withRef": 7
+     },
+     "480p": {
+      "noRef": 10.7,
+      "withRef": 6.4
+     },
+     "720p": {
+      "noRef": 10.7,
+      "withRef": 6.4
+     }
+    },
+    "share": 0.94,
+    "sizes": {
+     "1080p": [
+      1920,
+      1080
+     ],
+     "480p": [
+      854,
+      480
+     ],
+     "720p": [
+      1280,
+      720
+     ]
+    },
+    "tokensPerSecond": {
+     "1080p": 48600,
+     "480p": 9607.5,
+     "720p": 21600
+    }
+   },
+   "created": 1626777600,
+   "discountPercent": 6,
+   "display_name": "Seedance 2.5 Unlock",
+   "draft": true,
+   "id": "dreamina-seedance-2-5-260628",
+   "kind": "video",
+   "model_type": "video",
+   "name": "Seedance 2.5 Unlock",
+   "object": "model",
+   "officialPrice": {
+    "perSecond": {
+     "1080p": 0.5686,
+     "480p": 0.1028,
+     "720p": 0.2311
+    },
+    "unit": "USD per second of 16:9 output, no reference video"
+   },
+   "options": {
+    "duration_seconds": [
+     {
+      "value": "4"
+     },
+     {
+      "value": "5"
+     },
+     {
+      "value": "6"
+     },
+     {
+      "value": "7"
+     },
+     {
+      "value": "8"
+     },
+     {
+      "value": "9"
+     },
+     {
+      "value": "10"
+     },
+     {
+      "value": "11"
+     },
+     {
+      "value": "12"
+     },
+     {
+      "value": "13"
+     },
+     {
+      "value": "14"
+     },
+     {
+      "value": "15"
+     },
+     {
+      "value": "16"
+     },
+     {
+      "value": "17"
+     },
+     {
+      "value": "18"
+     },
+     {
+      "value": "19"
+     },
+     {
+      "value": "20"
+     },
+     {
+      "value": "21"
+     },
+     {
+      "value": "22"
+     },
+     {
+      "value": "23"
+     },
+     {
+      "value": "24"
+     },
+     {
+      "value": "25"
+     },
+     {
+      "value": "26"
+     },
+     {
+      "value": "27"
+     },
+     {
+      "value": "28"
+     },
+     {
+      "value": "29"
+     },
+     {
+      "value": "30"
+     }
+    ],
+    "resolution": [
+     {
+      "value": "480p"
+     },
+     {
+      "value": "720p"
+     },
+     {
+      "value": "1080p"
+     }
+    ]
+   },
+   "owned_by": "bytedance",
+   "price": {
+    "perSecond": {
+     "1080p": 0.5345,
+     "480p": 0.09663,
+     "720p": 0.2173
+    },
+    "unit": "USD per second of 16:9 output, no reference video"
+   },
+   "references": {
+    "audio": 10,
+    "image": 30,
+    "seconds": 30,
+    "video": 10
+   },
+   "resolutions": [
+    "480p",
+    "720p",
+    "1080p"
+   ],
+   "seconds": {
+    "max": 30,
+    "min": 4
+   },
+   "supported_endpoint_types": [
+    "openai-video"
+   ]
+  },
+  {
+   "api": "ark",
+   "bestFor": "The same model with fewer content limits (for example real people's faces), at a smaller discount.",
+   "billing": {
+    "officialPerMillionTokens": {
+     "1080p": {
+      "noRef": 7.7,
+      "withRef": 4.7
+     },
+     "480p": {
+      "noRef": 7,
+      "withRef": 4.3
+     },
+     "720p": {
+      "noRef": 7,
+      "withRef": 4.3
+     }
+    },
+    "share": 0.94,
+    "sizes": {
+     "1080p": [
+      1920,
+      1080
+     ],
+     "480p": [
+      864,
+      496
+     ],
+     "720p": [
+      1280,
+      720
+     ]
+    },
+    "tokensPerSecond": {
+     "1080p": 48600,
+     "480p": 10044,
+     "720p": 21600
+    }
+   },
+   "created": 1626777600,
+   "discountPercent": 6,
+   "display_name": "Seedance 2.0 Unlock",
+   "draft": false,
+   "id": "dreamina-seedance-2-0-260128",
+   "kind": "video",
+   "model_type": "video",
+   "name": "Seedance 2.0 Unlock",
+   "object": "model",
+   "officialPrice": {
+    "perSecond": {
+     "1080p": 0.3742,
+     "480p": 0.07031,
+     "720p": 0.1512
+    },
+    "unit": "USD per second of 16:9 output, no reference video"
+   },
+   "options": {
+    "duration_seconds": [
+     {
+      "value": "4"
+     },
+     {
+      "value": "5"
+     },
+     {
+      "value": "6"
+     },
+     {
+      "value": "7"
+     },
+     {
+      "value": "8"
+     },
+     {
+      "value": "9"
+     },
+     {
+      "value": "10"
+     },
+     {
+      "value": "11"
+     },
+     {
+      "value": "12"
+     },
+     {
+      "value": "13"
+     },
+     {
+      "value": "14"
+     },
+     {
+      "value": "15"
+     }
+    ],
+    "resolution": [
+     {
+      "value": "480p"
+     },
+     {
+      "value": "720p"
+     },
+     {
+      "value": "1080p"
+     }
+    ]
+   },
+   "owned_by": "bytedance",
+   "price": {
+    "perSecond": {
+     "1080p": 0.3518,
+     "480p": 0.06609,
+     "720p": 0.1421
+    },
+    "unit": "USD per second of 16:9 output, no reference video"
+   },
+   "references": {
+    "audio": 3,
+    "image": 9,
+    "seconds": 15,
+    "video": 3
+   },
+   "resolutions": [
+    "480p",
+    "720p",
+    "1080p"
+   ],
+   "seconds": {
+    "max": 15,
+    "min": 4
+   },
+   "supported_endpoint_types": [
+    "openai-video"
+   ]
+  },
+  {
+   "bestFor": "Photoreal pictures of people, products and places, and images that follow reference photos.",
+   "created": 1626777600,
+   "dialect": "size",
+   "discountPercent": 20,
+   "display_name": "Seedream 5.5",
+   "id": "dola-seedream-5-5-261028",
+   "kind": "image",
+   "model_type": "image",
+   "name": "Seedream 5.5",
+   "object": "model",
+   "officialPrice": {
+    "perImage": {
+     "1.5K": 0.02,
+     "1K": 0.02,
+     "2K": 0.035
+    },
+    "perReferenceImage": 0.008,
+    "unit": "USD per output image"
+   },
+   "owned_by": "bytedance",
+   "price": {
+    "perImage": {
+     "1.5K": 0.016,
+     "1K": 0.016,
+     "2K": 0.028
+    },
+    "perReferenceImage": 0.0064,
+    "unit": "USD per output image"
+   },
+   "sizes": [
+    "1K",
+    "1.5K",
+    "2K"
+   ],
+   "supported_endpoint_types": [
+    "image-generation",
+    "openai"
+   ]
+  },
+  {
+   "bestFor": "The previous Nano Banana. Use Nano Banana 2.1 unless the user asks for 2.",
+   "created": 1626777600,
+   "dialect": "aspect",
+   "discountPercent": 50,
+   "display_name": "Nano Banana 2",
+   "id": "gemini-3.1-flash-image",
+   "kind": "image",
+   "model_type": "image",
+   "name": "Nano Banana 2",
+   "object": "model",
+   "officialPrice": {
+    "perImage": {
+     "1K": 0.0672,
+     "2K": 0.1008,
+     "4K": 0.1512
+    },
+    "perReferenceImage": 0,
+    "unit": "USD per output image"
+   },
+   "owned_by": "google",
+   "price": {
+    "perImage": {
+     "1K": 0.0336,
+     "2K": 0.0504,
+     "4K": 0.0756
+    },
+    "perReferenceImage": 0,
+    "unit": "USD per output image"
+   },
+   "sizes": [
+    "1K",
+    "2K",
+    "4K"
+   ],
+   "supported_endpoint_types": [
+    "image-generation",
+    "gemini",
+    "openai"
+   ]
+  },
+  {
+   "api": "ark",
+   "bestFor": "The cheapest Seedance, for drafts and volume where cost matters more than quality; 480p or 720p, 4 to 15 seconds.",
+   "billing": {
+    "officialPerMillionTokens": {
+     "480p": {
+      "noRef": 3.5,
+      "withRef": 2.1
+     },
+     "720p": {
+      "noRef": 3.5,
+      "withRef": 2.1
+     }
+    },
+    "share": 0.33,
+    "sizes": {
+     "480p": [
+      864,
+      496
+     ],
+     "720p": [
+      1280,
+      720
+     ]
+    },
+    "tokensPerSecond": {
+     "480p": 10044,
+     "720p": 21600
+    }
+   },
+   "created": 1626777600,
+   "discountPercent": 67,
+   "display_name": "Seedance 2.0 mini",
+   "draft": false,
+   "id": "doubao-seedance-2-0-mini-260615",
+   "kind": "video",
+   "model_type": "video",
+   "name": "Seedance 2.0 mini",
+   "object": "model",
+   "officialPrice": {
+    "perSecond": {
+     "480p": 0.03515,
+     "720p": 0.0756
+    },
+    "unit": "USD per second of 16:9 output, no reference video"
+   },
+   "options": {
+    "duration_seconds": [
+     {
+      "value": "4"
+     },
+     {
+      "value": "5"
+     },
+     {
+      "value": "6"
+     },
+     {
+      "value": "7"
+     },
+     {
+      "value": "8"
+     },
+     {
+      "value": "9"
+     },
+     {
+      "value": "10"
+     },
+     {
+      "value": "11"
+     },
+     {
+      "value": "12"
+     },
+     {
+      "value": "13"
+     },
+     {
+      "value": "14"
+     },
+     {
+      "value": "15"
+     }
+    ],
+    "resolution": [
+     {
+      "value": "480p"
+     },
+     {
+      "value": "720p"
+     }
+    ]
+   },
+   "owned_by": "bytedance",
+   "price": {
+    "perSecond": {
+     "480p": 0.0116,
+     "720p": 0.02495
+    },
+    "unit": "USD per second of 16:9 output, no reference video"
+   },
+   "references": {
+    "audio": 3,
+    "image": 9,
+    "seconds": 15,
+    "video": 3
+   },
+   "resolutions": [
+    "480p",
+    "720p"
+   ],
+   "seconds": {
+    "max": 15,
+    "min": 4
+   },
+   "supported_endpoint_types": [
+    "openai-video"
+   ]
+  },
+  {
+   "api": "ark",
+   "bestFor": "The same model with fewer content limits (for example real people's faces), at a smaller discount.",
+   "billing": {
+    "officialPerMillionTokens": {
+     "480p": {
+      "noRef": 7,
+      "withRef": 4.3
+     },
+     "720p": {
+      "noRef": 7,
+      "withRef": 4.3
+     }
+    },
+    "share": 0.94,
+    "sizes": {
+     "480p": [
+      854,
+      480
+     ],
+     "720p": [
+      1280,
+      720
+     ]
+    },
+    "tokensPerSecond": {
+     "480p": 9607.5,
+     "720p": 21600
+    }
+   },
+   "created": 1626777600,
+   "discountPercent": 6,
+   "display_name": "Seedance 2.5 Flash Unlock",
+   "draft": false,
+   "id": "dreamina-seedance-2-5-flash-261115",
+   "kind": "video",
+   "model_type": "video",
+   "name": "Seedance 2.5 Flash Unlock",
+   "object": "model",
+   "officialPrice": {
+    "perSecond": {
+     "480p": 0.06725,
+     "720p": 0.1512
+    },
+    "unit": "USD per second of 16:9 output, no reference video"
+   },
+   "options": {
+    "duration_seconds": [
+     {
+      "value": "4"
+     },
+     {
+      "value": "5"
+     },
+     {
+      "value": "6"
+     },
+     {
+      "value": "7"
+     },
+     {
+      "value": "8"
+     },
+     {
+      "value": "9"
+     },
+     {
+      "value": "10"
+     },
+     {
+      "value": "11"
+     },
+     {
+      "value": "12"
+     },
+     {
+      "value": "13"
+     },
+     {
+      "value": "14"
+     },
+     {
+      "value": "15"
+     },
+     {
+      "value": "16"
+     },
+     {
+      "value": "17"
+     },
+     {
+      "value": "18"
+     },
+     {
+      "value": "19"
+     },
+     {
+      "value": "20"
+     },
+     {
+      "value": "21"
+     },
+     {
+      "value": "22"
+     },
+     {
+      "value": "23"
+     },
+     {
+      "value": "24"
+     },
+     {
+      "value": "25"
+     },
+     {
+      "value": "26"
+     },
+     {
+      "value": "27"
+     },
+     {
+      "value": "28"
+     },
+     {
+      "value": "29"
+     },
+     {
+      "value": "30"
+     }
+    ],
+    "resolution": [
+     {
+      "value": "480p"
+     },
+     {
+      "value": "720p"
+     }
+    ]
+   },
+   "owned_by": "bytedance",
+   "price": {
+    "perSecond": {
+     "480p": 0.06322,
+     "720p": 0.1421
+    },
+    "unit": "USD per second of 16:9 output, no reference video"
+   },
+   "references": {
+    "audio": 5,
+    "image": 10,
+    "seconds": 30,
+    "video": 5
+   },
+   "resolutions": [
+    "480p",
+    "720p"
+   ],
+   "seconds": {
+    "max": 30,
+    "min": 4
+   },
+   "supported_endpoint_types": [
+    "openai-video"
+   ]
+  },
+  {
+   "api": "ark",
+   "bestFor": "Drafts and cheaper videos at 480p or 720p, with the same inputs as Seedance 2.5.",
+   "billing": {
+    "officialPerMillionTokens": {
+     "480p": {
+      "noRef": 7,
+      "withRef": 4.3
+     },
+     "720p": {
+      "noRef": 7,
+      "withRef": 4.3
+     }
+    },
+    "share": 0.88,
+    "sizes": {
+     "480p": [
+      854,
+      480
+     ],
+     "720p": [
+      1280,
+      720
+     ]
+    },
+    "tokensPerSecond": {
+     "480p": 9607.5,
+     "720p": 21600
+    }
+   },
+   "created": 1626777600,
+   "discountPercent": 12,
+   "display_name": "Seedance 2.5 Flash",
+   "draft": false,
+   "id": "doubao-seedance-2-5-flash-261115",
+   "kind": "video",
+   "model_type": "video",
+   "name": "Seedance 2.5 Flash",
+   "object": "model",
+   "officialPrice": {
+    "perSecond": {
+     "480p": 0.06725,
+     "720p": 0.1512
+    },
+    "unit": "USD per second of 16:9 output, no reference video"
+   },
+   "options": {
+    "duration_seconds": [
+     {
+      "value": "4"
+     },
+     {
+      "value": "5"
+     },
+     {
+      "value": "6"
+     },
+     {
+      "value": "7"
+     },
+     {
+      "value": "8"
+     },
+     {
+      "value": "9"
+     },
+     {
+      "value": "10"
+     },
+     {
+      "value": "11"
+     },
+     {
+      "value": "12"
+     },
+     {
+      "value": "13"
+     },
+     {
+      "value": "14"
+     },
+     {
+      "value": "15"
+     },
+     {
+      "value": "16"
+     },
+     {
+      "value": "17"
+     },
+     {
+      "value": "18"
+     },
+     {
+      "value": "19"
+     },
+     {
+      "value": "20"
+     },
+     {
+      "value": "21"
+     },
+     {
+      "value": "22"
+     },
+     {
+      "value": "23"
+     },
+     {
+      "value": "24"
+     },
+     {
+      "value": "25"
+     },
+     {
+      "value": "26"
+     },
+     {
+      "value": "27"
+     },
+     {
+      "value": "28"
+     },
+     {
+      "value": "29"
+     },
+     {
+      "value": "30"
+     }
+    ],
+    "resolution": [
+     {
+      "value": "480p"
+     },
+     {
+      "value": "720p"
+     }
+    ]
+   },
+   "owned_by": "bytedance",
+   "price": {
+    "perSecond": {
+     "480p": 0.05918,
+     "720p": 0.1331
+    },
+    "unit": "USD per second of 16:9 output, no reference video"
+   },
+   "references": {
+    "audio": 5,
+    "image": 10,
+    "seconds": 30,
+    "video": 5
+   },
+   "resolutions": [
+    "480p",
+    "720p"
+   ],
+   "seconds": {
+    "max": 30,
+    "min": 4
+   },
+   "supported_endpoint_types": [
+    "openai-video"
+   ]
+  },
+  {
+   "api": "ark",
+   "bestFor": "Cheaper previews close to the final look; 480p or 720p, 4 to 15 seconds.",
+   "billing": {
+    "officialPerMillionTokens": {
+     "480p": {
+      "noRef": 5.6,
+      "withRef": 3.3
+     },
+     "720p": {
+      "noRef": 5.6,
+      "withRef": 3.3
+     }
+    },
+    "share": 0.5,
+    "sizes": {
+     "480p": [
+      864,
+      496
+     ],
+     "720p": [
+      1280,
+      720
+     ]
+    },
+    "tokensPerSecond": {
+     "480p": 10044,
+     "720p": 21600
+    }
+   },
+   "created": 1626777600,
+   "discountPercent": 50,
+   "display_name": "Seedance 2.0 Fast",
+   "draft": false,
+   "id": "doubao-seedance-2-0-fast-260128",
+   "kind": "video",
+   "model_type": "video",
+   "name": "Seedance 2.0 Fast",
+   "object": "model",
+   "officialPrice": {
+    "perSecond": {
+     "480p": 0.05625,
+     "720p": 0.121
+    },
+    "unit": "USD per second of 16:9 output, no reference video"
+   },
+   "options": {
+    "duration_seconds": [
+     {
+      "value": "4"
+     },
+     {
+      "value": "5"
+     },
+     {
+      "value": "6"
+     },
+     {
+      "value": "7"
+     },
+     {
+      "value": "8"
+     },
+     {
+      "value": "9"
+     },
+     {
+      "value": "10"
+     },
+     {
+      "value": "11"
+     },
+     {
+      "value": "12"
+     },
+     {
+      "value": "13"
+     },
+     {
+      "value": "14"
+     },
+     {
+      "value": "15"
+     }
+    ],
+    "resolution": [
+     {
+      "value": "480p"
+     },
+     {
+      "value": "720p"
+     }
+    ]
+   },
+   "owned_by": "bytedance",
+   "price": {
+    "perSecond": {
+     "480p": 0.02812,
+     "720p": 0.06048
+    },
+    "unit": "USD per second of 16:9 output, no reference video"
+   },
+   "references": {
+    "audio": 3,
+    "image": 9,
+    "seconds": 15,
+    "video": 3
+   },
+   "resolutions": [
+    "480p",
+    "720p"
+   ],
+   "seconds": {
+    "max": 15,
+    "min": 4
+   },
+   "supported_endpoint_types": [
+    "openai-video"
+   ]
+  }
+ ],
+ "object": "list",
+ "success": true
+}

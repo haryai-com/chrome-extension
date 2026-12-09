@@ -1,0 +1,208 @@
+{
+  "extName": {
+    "message": "HaryAI: 이미지를 영상으로"
+  },
+  "extDescription": {
+    "message": "AI 영상 공식가 대비 최대 67% 할인. 웹에서 이미지를 오른쪽 클릭하면 바로 영상으로 만들거나 편집할 수 있어요."
+  },
+  "menuVideo": {
+    "message": "이 이미지로 영상 만들기"
+  },
+  "menuEdit": {
+    "message": "이 이미지 편집하기"
+  },
+  "tabVideo": {
+    "message": "영상"
+  },
+  "tabEdit": {
+    "message": "이미지 편집"
+  },
+  "settings": {
+    "message": "설정"
+  },
+  "noKeyTitle": {
+    "message": "HaryAI 키를 등록하면 바로 쓸 수 있어요."
+  },
+  "addKey": {
+    "message": "키 등록"
+  },
+  "getKey": {
+    "message": "키 받기"
+  },
+  "pickHint": {
+    "message": "웹페이지의 이미지를 마우스 오른쪽 버튼으로 클릭하고 '이 이미지로 영상 만들기'나 '이 이미지 편집하기'를 고르세요."
+  },
+  "promptPlaceholderVideo": {
+    "message": "원하는 움직임을 적거나 위에서 고르세요"
+  },
+  "promptPlaceholderEdit": {
+    "message": "바꿀 내용을 적거나 위에서 고르세요"
+  },
+  "presetTurntable": {
+    "message": "360도 회전"
+  },
+  "promptTurntable": {
+    "message": "제품이 회전판 위에서 천천히 360도 돈다. 부드러운 스튜디오 조명, 카메라는 고정. 제품은 그대로 유지."
+  },
+  "presetWear": {
+    "message": "모델 착용"
+  },
+  "promptWear": {
+    "message": "모델이 이 아이템을 착용하고 자연광 속에서 카메라 쪽으로 걸어온다. 아이템은 이미지와 똑같이."
+  },
+  "presetPushIn": {
+    "message": "천천히 다가가기"
+  },
+  "promptPushIn": {
+    "message": "카메라가 피사체 쪽으로 천천히 다가간다. 자연스럽고 잔잔한 움직임, 나머지는 바꾸지 않는다."
+  },
+  "presetLifestyle": {
+    "message": "라이프스타일 장면"
+  },
+  "promptLifestyle": {
+    "message": "밝은 일상 장면에서 이 제품을 쓰는 모습. 자연광, 핸드헬드 카메라. 제품은 이미지와 똑같이."
+  },
+  "presetWhite": {
+    "message": "흰 배경"
+  },
+  "promptWhite": {
+    "message": "배경을 지우고 제품을 새하얀 배경 위에 부드러운 그림자와 함께 놓는다. 제품은 그대로 유지."
+  },
+  "presetScene": {
+    "message": "배경 바꾸기"
+  },
+  "promptScene": {
+    "message": "제품은 그대로 두고, 제품에 어울리는 밝고 자연스러운 일상 장면에 놓는다."
+  },
+  "presetStudio": {
+    "message": "스튜디오 촬영"
+  },
+  "promptStudio": {
+    "message": "깔끔한 스튜디오 제품 사진으로 바꾼다. 부드럽고 고른 조명, 밝은 회색 무지 배경, 제품 아래 은은한 그림자. 제품은 그대로 유지."
+  },
+  "model": {
+    "message": "모델"
+  },
+  "imageAs": {
+    "message": "이미지 사용 방식"
+  },
+  "asFirstFrame": {
+    "message": "첫 프레임"
+  },
+  "asReference": {
+    "message": "참고 이미지"
+  },
+  "resolution": {
+    "message": "해상도"
+  },
+  "duration": {
+    "message": "길이"
+  },
+  "secondsN": {
+    "message": "$VALUE$초",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "sound": {
+    "message": "소리 포함"
+  },
+  "size": {
+    "message": "크기"
+  },
+  "quote": {
+    "message": "약 $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "makeVideo": {
+    "message": "영상 만들기"
+  },
+  "makeImage": {
+    "message": "편집하기"
+  },
+  "download": {
+    "message": "다운로드"
+  },
+  "errKey": {
+    "message": "키가 거부됐어요. 설정에서 확인해 주세요."
+  },
+  "errBalance": {
+    "message": "잔액이 부족해요."
+  },
+  "topUp": {
+    "message": "충전하기"
+  },
+  "errModel": {
+    "message": "지금 이 키로는 이 모델을 쓸 수 없어요. 다른 모델을 골라 주세요."
+  },
+  "errRefused": {
+    "message": "모델의 콘텐츠 검수에서 거절됐어요. 프롬프트나 이미지를 바꿔 주세요."
+  },
+  "errCopyright": {
+    "message": "저작권 문제가 있을 수 있어 거절됐어요. 프롬프트나 이미지를 바꿔 주세요."
+  },
+  "errImage": {
+    "message": "모델이 이 이미지를 읽지 못했어요."
+  },
+  "allowSite": {
+    "message": "$VALUE$ 이미지 허용",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "errBusy": {
+    "message": "지금 요청이 많아요. 잠시 후 다시 시도해 주세요."
+  },
+  "errSuspended": {
+    "message": "이 계정은 정지됐어요. support@haryai.com 으로 문의해 주세요."
+  },
+  "errShape": {
+    "message": "이미지가 너무 길거나 넓어서 영상으로 만들 수 없어요 (2:5에서 5:2 사이여야 해요)."
+  },
+  "errNoImage": {
+    "message": "이 이미지를 읽지 못했어요."
+  },
+  "errFailed": {
+    "message": "실패했어요: $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "optKeyLabel": {
+    "message": "HaryAI 키"
+  },
+  "optSave": {
+    "message": "저장"
+  },
+  "optRemove": {
+    "message": "삭제"
+  },
+  "optSaved": {
+    "message": "저장했어요. 키가 정상이에요."
+  },
+  "optBad": {
+    "message": "이 키는 거부됐어요."
+  },
+  "optNet": {
+    "message": "HaryAI에 연결하지 못했어요. 인터넷 연결을 확인하고 다시 시도해 주세요."
+  },
+  "optPrivacy": {
+    "message": "키는 이 브라우저에만 저장되고 api.haryai.com 외에는 보내지 않아요."
+  },
+  "optGetKey": {
+    "message": "HaryAI 대시보드에서 키 받기"
+  },
+  "optSignup": {
+    "message": "HaryAI가 처음이라면 계정 만들기"
+  }
+}

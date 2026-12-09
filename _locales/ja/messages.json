@@ -1,0 +1,208 @@
+{
+  "extName": {
+    "message": "HaryAI：画像から動画"
+  },
+  "extDescription": {
+    "message": "AI動画は公式価格から最大67%オフ。ウェブ上の画像を右クリックするだけで、動画にしたり編集したりできます。"
+  },
+  "menuVideo": {
+    "message": "この画像を動画にする"
+  },
+  "menuEdit": {
+    "message": "この画像を編集する"
+  },
+  "tabVideo": {
+    "message": "動画"
+  },
+  "tabEdit": {
+    "message": "画像編集"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "noKeyTitle": {
+    "message": "HaryAI のキーを登録すると使えます。"
+  },
+  "addKey": {
+    "message": "キーを登録"
+  },
+  "getKey": {
+    "message": "キーを取得"
+  },
+  "pickHint": {
+    "message": "ページ上の画像を右クリックして「この画像を動画にする」か「この画像を編集する」を選んでください。"
+  },
+  "promptPlaceholderVideo": {
+    "message": "動きを書くか、上から選んでください"
+  },
+  "promptPlaceholderEdit": {
+    "message": "変えたい内容を書くか、上から選んでください"
+  },
+  "presetTurntable": {
+    "message": "回転台"
+  },
+  "promptTurntable": {
+    "message": "商品が回転台の上でゆっくり360度回る。やわらかいスタジオ照明、カメラは固定。商品はそのままの見た目で。"
+  },
+  "presetWear": {
+    "message": "モデル着用"
+  },
+  "promptWear": {
+    "message": "モデルがこのアイテムを身につけて、自然光の中でカメラに向かって歩いてくる。アイテムは画像のとおりの見た目で。"
+  },
+  "presetPushIn": {
+    "message": "ゆっくり寄る"
+  },
+  "promptPushIn": {
+    "message": "カメラが被写体にゆっくり寄っていく。自然でおだやかな動きで、ほかは何も変えない。"
+  },
+  "presetLifestyle": {
+    "message": "使用シーン"
+  },
+  "promptLifestyle": {
+    "message": "明るい日常のシーンでこの商品が使われている。自然光、手持ちカメラ。商品は画像のとおりの見た目で。"
+  },
+  "presetWhite": {
+    "message": "白背景"
+  },
+  "promptWhite": {
+    "message": "背景を消して、商品を真っ白な背景に置き、やわらかい影をつける。商品はそのままの見た目で。"
+  },
+  "presetScene": {
+    "message": "背景を変える"
+  },
+  "promptScene": {
+    "message": "商品はそのままに、商品に合う明るく自然な生活シーンに置く。"
+  },
+  "presetStudio": {
+    "message": "スタジオ撮影風"
+  },
+  "promptStudio": {
+    "message": "きれいなスタジオの商品写真にする。やわらかく均一な照明、明るいグレーの無地の背景、商品の下に自然な影。商品はそのままの見た目で。"
+  },
+  "model": {
+    "message": "モデル"
+  },
+  "imageAs": {
+    "message": "画像の使い方"
+  },
+  "asFirstFrame": {
+    "message": "最初のフレーム"
+  },
+  "asReference": {
+    "message": "参考画像"
+  },
+  "resolution": {
+    "message": "解像度"
+  },
+  "duration": {
+    "message": "長さ"
+  },
+  "secondsN": {
+    "message": "$VALUE$ 秒",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "sound": {
+    "message": "音声あり"
+  },
+  "size": {
+    "message": "サイズ"
+  },
+  "quote": {
+    "message": "約 $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "makeVideo": {
+    "message": "動画を作る"
+  },
+  "makeImage": {
+    "message": "編集する"
+  },
+  "download": {
+    "message": "ダウンロード"
+  },
+  "errKey": {
+    "message": "キーが無効です。設定で確認してください。"
+  },
+  "errBalance": {
+    "message": "残高が足りません。"
+  },
+  "topUp": {
+    "message": "チャージする"
+  },
+  "errModel": {
+    "message": "このモデルは今このキーで使えません。別のモデルを選んでください。"
+  },
+  "errRefused": {
+    "message": "モデルのコンテンツ審査で断られました。プロンプトか画像を変えてください。"
+  },
+  "errCopyright": {
+    "message": "著作権の可能性があるとして断られました。プロンプトか画像を変えてください。"
+  },
+  "errImage": {
+    "message": "モデルがこの画像を読み込めませんでした。"
+  },
+  "allowSite": {
+    "message": "$VALUE$ の画像を許可する",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "errBusy": {
+    "message": "混み合っています。少し待ってからもう一度お試しください。"
+  },
+  "errSuspended": {
+    "message": "このアカウントは停止されています。support@haryai.com までご連絡ください。"
+  },
+  "errShape": {
+    "message": "この画像は縦長または横長すぎて動画にできません（2:5 から 5:2 まで）。"
+  },
+  "errNoImage": {
+    "message": "この画像を読み込めませんでした。"
+  },
+  "errFailed": {
+    "message": "うまくいきませんでした：$VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "optKeyLabel": {
+    "message": "HaryAI のキー"
+  },
+  "optSave": {
+    "message": "保存"
+  },
+  "optRemove": {
+    "message": "削除"
+  },
+  "optSaved": {
+    "message": "保存しました。キーは有効です。"
+  },
+  "optBad": {
+    "message": "このキーは無効です。"
+  },
+  "optNet": {
+    "message": "HaryAI に接続できませんでした。接続を確認してもう一度お試しください。"
+  },
+  "optPrivacy": {
+    "message": "キーはこのブラウザの中だけに保存され、api.haryai.com 以外には送られません。"
+  },
+  "optGetKey": {
+    "message": "HaryAI のダッシュボードでキーを取得"
+  },
+  "optSignup": {
+    "message": "はじめての方はアカウントを作成"
+  }
+}
