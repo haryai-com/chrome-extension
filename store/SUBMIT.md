@@ -36,17 +36,13 @@ per language the package has; fill the description in each:
 **Graphic assets** (per language; English first, the others fall back to it):
 
 - Store icon 128x128: `icons/icon-128.png`.
-- Screenshots: 1280x800 PNG or JPEG, 1 to 5. The five to take are in
-  `store/screenshots.md`. How to make them without touching your own
-  browser: run the extension in a throwaway headless Chrome (as
-  `test/browser.mjs` does) with a real key, open a product page at 880x800
-  and the side panel page at 400x800, screenshot both, and put them side by
-  side on a 1280x800 canvas. Headless Chrome can't capture the right-click
-  menu (it's a native menu): for screenshot 1, use a visible Chrome on a
-  GitHub macOS or Windows runner (as haryai-com/docs-screenshots does), or
-  leave that one out.
-- Small promo tile 440x280: optional; recommended, as the store uses it in
-  lists. The logo, the name, and the discount line from the summary.
+- Screenshots (1280x800, in this order): `store/screenshots/1-make-video.png`,
+  `2-video-result.png`, `3-edit.png`, `4-edit-result.png`. English UI; use the
+  same four for every language unless localized ones are made.
+  `store/screenshots/make.mjs` remakes them in a throwaway headless Chrome
+  from the files of a real run (no API calls).
+- Small promo tile 440x280: `store/screenshots/promo-440x280.png` (the logo,
+  the name, and the discount line read from the summary).
 - Marquee 1400x560: optional, only used if the store features it. Skip.
 
 **Additional fields**

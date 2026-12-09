@@ -31,7 +31,7 @@ const state = {
   image: null, // { src, bytes: {blob,url,width,height} | null, width, height }
   prefs: { video: {}, edit: {} },
   busy: false,
-  result: null, // { url, filename }
+  result: null, // { mode, url, filename }
 };
 
 // ---- setup ---------------------------------------------------------------------
@@ -206,6 +206,8 @@ function render() {
   $("work").hidden = !hasKey || !state.pick;
   $("videoControls").hidden = state.mode !== "video";
   $("editControls").hidden = state.mode !== "edit";
+  // A result shows under the tab that made it.
+  $("result").hidden = !state.result || state.result.mode !== state.mode;
   const q = currentQuote();
   $("quote").textContent = q != null ? t("quote", [money(q)]) : "";
   $("submit").disabled = state.busy || q == null || !$("prompt").value.trim() || !state.image;
@@ -264,7 +266,7 @@ function clearResult() {
 
 function showVideo(url, id) {
   clearResult();
-  state.result = { url, filename: `haryai-${id || Date.now()}.mp4` };
+  state.result = { mode: "video", url, filename: `haryai-${id || Date.now()}.mp4` };
   $("resultVideo").src = url;
   $("resultVideo").hidden = false;
   $("result").hidden = false;
@@ -272,7 +274,7 @@ function showVideo(url, id) {
 
 function showImage(url, ext) {
   clearResult();
-  state.result = { url, filename: `haryai-${Date.now()}.${ext}` };
+  state.result = { mode: "edit", url, filename: `haryai-${Date.now()}.${ext}` };
   $("resultImage").src = url;
   $("resultImage").hidden = false;
   $("result").hidden = false;
