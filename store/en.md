@@ -20,7 +20,7 @@ FOR PRODUCT VIDEO AND PRODUCT PHOTOS
 Make videos and photos for your shop, ads and social posts straight from the page you're on: your own store, a supplier's listing or a mood board.
 
 MODELS
-Video: Seedance and HappyWan. Images: Seedream, Nano Banana, and GPT-Image. You see the models your key can use, and the price of each video or image before you make it.
+Video: Seedance, HappyWan, and Kling. Images: Seedream, Nano Banana, and GPT-Image. You see the models your key can use, and the price of each video or image before you make it.
 
 HOW TO START
 1. Create a HaryAI account at https://haryai.com/en/signup and verify your email: you get $0.35 of balance to try.

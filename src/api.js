@@ -120,6 +120,10 @@ export function gptImageSize(size, w, h) {
 /** How a video model is called: its card's `api`, ModelArk's by default. */
 export const apiOf = (m) => m.api || "ark";
 
+/** A model behind the gateway's compatibility layer over its own API (its
+ *  card has `nativeApi`) takes the image as a first frame only. */
+export const framesOnly = (m) => !!m?.nativeApi;
+
 /**
  * The submit request for one image-to-video job.
  * image: { url } (an http(s) or data: URL), width, height.
@@ -127,6 +131,7 @@ export const apiOf = (m) => m.api || "ark";
  * (the image is a reference; the scene is new).
  */
 export function videoRequest(m, { prompt, image, width, height, role = "first_frame", resolution, seconds, audio = false }) {
+  if (framesOnly(m)) role = "first_frame";
   const frame = role === "first_frame";
   const ratio = frame ? "adaptive" : nearestRatio(width, height);
   if (apiOf(m) === "dashscope") {

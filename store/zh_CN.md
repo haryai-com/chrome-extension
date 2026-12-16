@@ -20,7 +20,7 @@ AI 修图
 网店、广告和社交媒体要用的视频和图片，在你正在看的网页上就能直接做：自己的店铺、供应商的商品页、灵感图板都可以。
 
 可用的模型
-视频：Seedance和HappyWan。图片：Seedream、Nano Banana和GPT-Image。插件只显示你的 key 能用的模型，生成之前会先告诉你这条视频或这张图要花多少钱。
+视频：Seedance、HappyWan和Kling。图片：Seedream、Nano Banana和GPT-Image。插件只显示你的 key 能用的模型，生成之前会先告诉你这条视频或这张图要花多少钱。
 
 怎么开始
 1. 在 https://haryai.com/zh/signup 注册 HaryAI 账户并验证邮箱，就能拿到 $0.35 的体验余额。

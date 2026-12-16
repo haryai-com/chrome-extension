@@ -2,6 +2,197 @@
  "data": [
   {
    "api": "ark",
+   "audio": "always",
+   "bestFor": "Text or first and last frames, with sound and up to 45 seconds per clip. Draft at 480p, then render at 1080p.",
+   "billing": {
+    "share": 0.8
+   },
+   "created": 1626777600,
+   "discountPercent": 20,
+   "display_name": "Kling 4.5 Preview",
+   "draft": true,
+   "id": "kling-4.5-preview-cn",
+   "kind": "video",
+   "model_type": "video",
+   "name": "Kling 4.5 Preview",
+   "nativeApi": "kling",
+   "object": "model",
+   "officialPrice": {
+    "perSecond": {
+     "1080p": 0.197,
+     "480p": 0.049
+    },
+    "unit": "USD per second of output"
+   },
+   "options": {
+    "duration_seconds": [
+     {
+      "value": "3"
+     },
+     {
+      "value": "4"
+     },
+     {
+      "value": "5"
+     },
+     {
+      "value": "6"
+     },
+     {
+      "value": "7"
+     },
+     {
+      "value": "8"
+     },
+     {
+      "value": "9"
+     },
+     {
+      "value": "10"
+     },
+     {
+      "value": "11"
+     },
+     {
+      "value": "12"
+     },
+     {
+      "value": "13"
+     },
+     {
+      "value": "14"
+     },
+     {
+      "value": "15"
+     },
+     {
+      "value": "16"
+     },
+     {
+      "value": "17"
+     },
+     {
+      "value": "18"
+     },
+     {
+      "value": "19"
+     },
+     {
+      "value": "20"
+     },
+     {
+      "value": "21"
+     },
+     {
+      "value": "22"
+     },
+     {
+      "value": "23"
+     },
+     {
+      "value": "24"
+     },
+     {
+      "value": "25"
+     },
+     {
+      "value": "26"
+     },
+     {
+      "value": "27"
+     },
+     {
+      "value": "28"
+     },
+     {
+      "value": "29"
+     },
+     {
+      "value": "30"
+     },
+     {
+      "value": "31"
+     },
+     {
+      "value": "32"
+     },
+     {
+      "value": "33"
+     },
+     {
+      "value": "34"
+     },
+     {
+      "value": "35"
+     },
+     {
+      "value": "36"
+     },
+     {
+      "value": "37"
+     },
+     {
+      "value": "38"
+     },
+     {
+      "value": "39"
+     },
+     {
+      "value": "40"
+     },
+     {
+      "value": "41"
+     },
+     {
+      "value": "42"
+     },
+     {
+      "value": "43"
+     },
+     {
+      "value": "44"
+     },
+     {
+      "value": "45"
+     }
+    ],
+    "resolution": [
+     {
+      "value": "480p"
+     },
+     {
+      "value": "1080p"
+     }
+    ]
+   },
+   "owned_by": "kling",
+   "price": {
+    "perSecond": {
+     "1080p": 0.1576,
+     "480p": 0.0392
+    },
+    "unit": "USD per second of output"
+   },
+   "references": {
+    "audio": 0,
+    "image": 2,
+    "seconds": 0,
+    "video": 0
+   },
+   "resolutions": [
+    "480p",
+    "1080p"
+   ],
+   "seconds": {
+    "max": 45,
+    "min": 3
+   },
+   "supported_endpoint_types": [
+    "openai-video"
+   ]
+  },
+  {
+   "api": "ark",
    "bestFor": "The previous generation's finished videos, up to 1080p, 4 to 15 seconds.",
    "billing": {
     "officialPerMillionTokens": {
@@ -136,7 +327,7 @@
    ]
   },
   {
-   "bestFor": "Images with readable text (cards, posters, UI, logos, icons), editing an existing image, and 4K.",
+   "bestFor": "The previous Nano Banana, at the same price. Use Nano Banana 3 unless the user asks for 2.1.",
    "created": 1626777600,
    "dialect": "aspect",
    "discountPercent": 50,
@@ -218,7 +409,7 @@
   },
   {
    "api": "ark",
-   "bestFor": "The same model with fewer content limits (for example real people's faces), at a smaller discount.",
+   "bestFor": "The same model with fewer content limits, at a smaller discount.",
    "billing": {
     "officialPerMillionTokens": {
      "480p": {
@@ -757,7 +948,7 @@
   },
   {
    "api": "ark",
-   "bestFor": "The same model with fewer content limits (for example real people's faces), at a smaller discount.",
+   "bestFor": "The same model with fewer content limits, at a smaller discount.",
    "billing": {
     "officialPerMillionTokens": {
      "480p": {
@@ -877,7 +1068,7 @@
   },
   {
    "api": "ark",
-   "bestFor": "The same model with fewer content limits (for example real people's faces), at a smaller discount.",
+   "bestFor": "The same model with fewer content limits, at a smaller discount.",
    "billing": {
     "officialPerMillionTokens": {
      "1080p": {
@@ -1057,7 +1248,198 @@
   },
   {
    "api": "ark",
-   "bestFor": "The same model with fewer content limits (for example real people's faces), at a smaller discount.",
+   "audio": "always",
+   "bestFor": "The international edition for text or first and last frames, with sound and up to 45 seconds per clip.",
+   "billing": {
+    "share": 0.88
+   },
+   "created": 1626777600,
+   "discountPercent": 12,
+   "display_name": "Kling 4.5 Preview Unlock",
+   "draft": true,
+   "id": "kling-4.5-preview",
+   "kind": "video",
+   "model_type": "video",
+   "name": "Kling 4.5 Preview Unlock",
+   "nativeApi": "kling",
+   "object": "model",
+   "officialPrice": {
+    "perSecond": {
+     "1080p": 0.197,
+     "480p": 0.049
+    },
+    "unit": "USD per second of output"
+   },
+   "options": {
+    "duration_seconds": [
+     {
+      "value": "3"
+     },
+     {
+      "value": "4"
+     },
+     {
+      "value": "5"
+     },
+     {
+      "value": "6"
+     },
+     {
+      "value": "7"
+     },
+     {
+      "value": "8"
+     },
+     {
+      "value": "9"
+     },
+     {
+      "value": "10"
+     },
+     {
+      "value": "11"
+     },
+     {
+      "value": "12"
+     },
+     {
+      "value": "13"
+     },
+     {
+      "value": "14"
+     },
+     {
+      "value": "15"
+     },
+     {
+      "value": "16"
+     },
+     {
+      "value": "17"
+     },
+     {
+      "value": "18"
+     },
+     {
+      "value": "19"
+     },
+     {
+      "value": "20"
+     },
+     {
+      "value": "21"
+     },
+     {
+      "value": "22"
+     },
+     {
+      "value": "23"
+     },
+     {
+      "value": "24"
+     },
+     {
+      "value": "25"
+     },
+     {
+      "value": "26"
+     },
+     {
+      "value": "27"
+     },
+     {
+      "value": "28"
+     },
+     {
+      "value": "29"
+     },
+     {
+      "value": "30"
+     },
+     {
+      "value": "31"
+     },
+     {
+      "value": "32"
+     },
+     {
+      "value": "33"
+     },
+     {
+      "value": "34"
+     },
+     {
+      "value": "35"
+     },
+     {
+      "value": "36"
+     },
+     {
+      "value": "37"
+     },
+     {
+      "value": "38"
+     },
+     {
+      "value": "39"
+     },
+     {
+      "value": "40"
+     },
+     {
+      "value": "41"
+     },
+     {
+      "value": "42"
+     },
+     {
+      "value": "43"
+     },
+     {
+      "value": "44"
+     },
+     {
+      "value": "45"
+     }
+    ],
+    "resolution": [
+     {
+      "value": "480p"
+     },
+     {
+      "value": "1080p"
+     }
+    ]
+   },
+   "owned_by": "kling",
+   "price": {
+    "perSecond": {
+     "1080p": 0.17336,
+     "480p": 0.04312
+    },
+    "unit": "USD per second of output"
+   },
+   "references": {
+    "audio": 0,
+    "image": 2,
+    "seconds": 0,
+    "video": 0
+   },
+   "resolutions": [
+    "480p",
+    "1080p"
+   ],
+   "seconds": {
+    "max": 45,
+    "min": 3
+   },
+   "supported_endpoint_types": [
+    "openai-video"
+   ]
+  },
+  {
+   "api": "ark",
+   "bestFor": "The same model with fewer content limits, at a smaller discount.",
    "billing": {
     "officialPerMillionTokens": {
      "1080p": {
@@ -1231,7 +1613,7 @@
    ]
   },
   {
-   "bestFor": "The previous Nano Banana. Use Nano Banana 2.1 unless the user asks for 2.",
+   "bestFor": "An older Nano Banana. Use Nano Banana 3 unless the user asks for 2.",
    "created": 1626777600,
    "dialect": "aspect",
    "discountPercent": 50,
@@ -1392,8 +1774,49 @@
    ]
   },
   {
+   "bestFor": "Images with readable text in any language (posters, cards, UI, logos, icons), editing an existing image or a logo into a new one, and 4K.",
+   "created": 1626777600,
+   "dialect": "aspect",
+   "discountPercent": 50,
+   "display_name": "Nano Banana 3",
+   "id": "gemini-nano-banana-3",
+   "kind": "image",
+   "model_type": "image",
+   "name": "Nano Banana 3",
+   "object": "model",
+   "officialPrice": {
+    "perImage": {
+     "1K": 0.0336,
+     "2K": 0.0504,
+     "4K": 0.1134
+    },
+    "perReferenceImage": 0,
+    "unit": "USD per output image"
+   },
+   "owned_by": "google",
+   "price": {
+    "perImage": {
+     "1K": 0.0168,
+     "2K": 0.0252,
+     "4K": 0.0567
+    },
+    "perReferenceImage": 0,
+    "unit": "USD per output image"
+   },
+   "sizes": [
+    "1K",
+    "2K",
+    "4K"
+   ],
+   "supported_endpoint_types": [
+    "image-generation",
+    "gemini",
+    "openai"
+   ]
+  },
+  {
    "api": "ark",
-   "bestFor": "The same model with fewer content limits (for example real people's faces), at a smaller discount.",
+   "bestFor": "The same model with fewer content limits, at a smaller discount.",
    "billing": {
     "officialPerMillionTokens": {
      "480p": {

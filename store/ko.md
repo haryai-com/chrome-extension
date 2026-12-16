@@ -20,7 +20,7 @@ AI 사진 편집
 쇼핑몰, 광고, SNS에 올릴 영상과 사진을 지금 보고 있는 페이지에서 바로 만들어요. 내 스토어든, 공급처 상품 페이지든, 레퍼런스 보드든 상관없어요.
 
 쓸 수 있는 모델
-영상: Seedance 및 HappyWan. 이미지: Seedream, Nano Banana 및 GPT-Image. 내 키로 쓸 수 있는 모델이 보이고, 만들기 전에 영상 한 편, 이미지 한 장의 가격을 먼저 확인할 수 있어요.
+영상: Seedance, HappyWan 및 Kling. 이미지: Seedream, Nano Banana 및 GPT-Image. 내 키로 쓸 수 있는 모델이 보이고, 만들기 전에 영상 한 편, 이미지 한 장의 가격을 먼저 확인할 수 있어요.
 
 시작하는 방법
 1. https://haryai.com/ko/signup 에서 HaryAI 계정을 만들고 이메일을 인증하면 체험 잔액 $0.35를 드려요.

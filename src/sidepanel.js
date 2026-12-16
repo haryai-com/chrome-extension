@@ -1,5 +1,5 @@
 import {
-  apiOf, classifyError, clampSeconds, defaultResolution, defaultSize, fetchModels, imageOf, imageQuote, imageRequest,
+  apiOf, classifyError, clampSeconds, defaultResolution, defaultSize, fetchModels, framesOnly, imageOf, imageQuote, imageRequest,
   money, nameOf, parseTask, pollDelay, pollUrl, secondsOf, takesUrl, taskIdOf, videoQuote, videoRequest,
 } from "./api.js";
 import { siteUrl } from "./config.js";
@@ -122,8 +122,25 @@ function setMode(mode, { keepPrompt = false } = {}) {
   for (const b of document.querySelectorAll(".tabs button")) b.setAttribute("aria-selected", String(b.dataset.mode === mode));
   $("prompt").placeholder = t(mode === "video" ? "promptPlaceholderVideo" : "promptPlaceholderEdit");
   $("submit").textContent = t(mode === "video" ? "makeVideo" : "makeImage");
-  const chips = $("presets");
-  chips.replaceChildren(...PRESETS[mode].map((p) => {
+  fillPresets();
+  if (!keepPrompt && !state.busy) $("prompt").value = "";
+  markPreset();
+  render();
+}
+
+// The presets the picked model takes: a model that takes the image only as a
+// first frame drops the reference presets and the reference option.
+function presets() {
+  if (state.mode !== "video" || !framesOnly(videoModel())) return PRESETS[state.mode];
+  return PRESETS.video.filter((p) => p.role !== "reference_image");
+}
+
+function fillPresets() {
+  const refs = !framesOnly(videoModel());
+  const ref = $("vRole").querySelector('option[value="reference_image"]');
+  ref.hidden = ref.disabled = !refs;
+  if (!refs) $("vRole").value = "first_frame";
+  $("presets").replaceChildren(...presets().map((p) => {
     const b = document.createElement("button");
     b.type = "button";
     b.textContent = t(p.label);
@@ -135,15 +152,12 @@ function setMode(mode, { keepPrompt = false } = {}) {
     };
     return b;
   }));
-  if (!keepPrompt && !state.busy) $("prompt").value = "";
-  markPreset();
-  render();
 }
 
 function markPreset() {
   const text = $("prompt").value.trim();
   const buttons = $("presets").children;
-  PRESETS[state.mode].forEach((p, i) => buttons[i]?.setAttribute("aria-pressed", String(text === t(p.prompt))));
+  presets().forEach((p, i) => buttons[i]?.setAttribute("aria-pressed", String(text === t(p.prompt))));
 }
 
 const options = (sel, items, value) => {
@@ -161,6 +175,8 @@ function fillModels() {
   $("vAudio").checked = !!pv.audio;
   fillVideoLimits(pv.resolution, pv.seconds);
   fillImageSizes(pe.size);
+  fillPresets();
+  markPreset();
 }
 
 const videoModel = () => state.models?.video.find((m) => m.id === $("vModel").value);
@@ -180,7 +196,11 @@ function fillImageSizes(size) {
 }
 
 function onControl(e) {
-  if (e.target.id === "vModel") fillVideoLimits($("vRes").value, Number($("vSec").value));
+  if (e.target.id === "vModel") {
+    fillVideoLimits($("vRes").value, Number($("vSec").value));
+    fillPresets();
+    markPreset();
+  }
   if (e.target.id === "iModel") fillImageSizes($("iSize").value);
   state.prefs = {
     video: { model: $("vModel").value, role: $("vRole").value, resolution: $("vRes").value, seconds: Number($("vSec").value), audio: $("vAudio").checked },

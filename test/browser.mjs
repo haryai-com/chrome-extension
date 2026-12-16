@@ -69,6 +69,13 @@ ok((await panel.$eval("#vRole", (s) => s.value)) === "reference_image" && (await
 await panel.selectOption("#vModel", { label: "HappyWan" });
 const hw = await panel.$$eval("#vSec option", (o) => [o[0].value, o.at(-1).value]);
 ok(hw.join() === "2,45", `HappyWan seconds from data: ${hw}`);
+const framesOnly = models.find((m) => m.nativeApi);
+if (framesOnly) {
+  await panel.selectOption("#vModel", framesOnly.id);
+  const chips = await panel.$$eval("#presets button", (b) => b.length);
+  const refOff = await panel.$eval('#vRole option[value="reference_image"]', (o) => o.disabled);
+  ok(chips === 2 && refOff && (await panel.$eval("#vRole", (s) => s.value)) === "first_frame", `${framesOnly.name}: first-frame presets only (${chips}), reference option off`);
+}
 await panel.selectOption("#vModel", { label: "Seedance 2.0 mini" });
 await panel.selectOption("#vRes", "480p");
 await panel.selectOption("#vSec", "4");

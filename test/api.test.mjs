@@ -7,7 +7,7 @@ import { test } from "node:test";
 
 import {
   classifyError, clampSeconds, defaultResolution, defaultSize, fetchModels, gptImageSize, imageOf, imageQuote, imageRequest,
-  mediaModels, money, nearestRatio, parseTask, pollDelay, pollUrl, secondsOf, seedreamSize, taskIdOf, takesUrl, videoQuote, videoRequest,
+  framesOnly, mediaModels, money, nearestRatio, parseTask, pollDelay, pollUrl, secondsOf, seedreamSize, taskIdOf, takesUrl, videoQuote, videoRequest,
 } from "../src/api.js";
 
 const reply = JSON.parse(readFileSync(new URL("./models.fixture.json", import.meta.url), "utf8"));
@@ -94,6 +94,16 @@ test("Seedance request: ModelArk format, image as first frame, adaptive ratio, d
   assert.equal(ref.body.ratio, "3:4");
   assert.equal(ref.body.content[1].role, "reference_image");
   assert.equal(ref.body.generate_audio, true);
+});
+
+test("A frames-only model (nativeApi on its card) gets the image as its first frame, never a reference", () => {
+  const m = video.find(framesOnly);
+  assert.ok(m, "the fixture has a model with nativeApi");
+  assert.ok(video.some((x) => !framesOnly(x)));
+  const r = videoRequest(m, { prompt: "walk", image: "https://x/y.jpg", width: 800, height: 1000, role: "reference_image", resolution: "480p", seconds: m.seconds.min });
+  assert.equal(r.body.content[1].role, "first_frame");
+  assert.equal(r.body.generate_audio, m.audio === "always" ? true : false);
+  assert.equal("return_last_frame" in r.body, false);
 });
 
 test("HappyWan request: DashScope format with the async header", () => {
