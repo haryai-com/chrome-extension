@@ -96,9 +96,9 @@ test("Seedance request: ModelArk format, image as first frame, adaptive ratio, d
   assert.equal(ref.body.generate_audio, true);
 });
 
-test("A frames-only model (nativeApi on its card) gets the image as its first frame, never a reference", () => {
+test("A frames-only model (references.image 0 on its card) gets the image as its first frame, never a reference", () => {
   const m = video.find(framesOnly);
-  assert.ok(m, "the fixture has a model with nativeApi");
+  assert.ok(m, "the fixture has a model that takes no reference images");
   assert.ok(video.some((x) => !framesOnly(x)));
   const r = videoRequest(m, { prompt: "walk", image: "https://x/y.jpg", width: 800, height: 1000, role: "reference_image", resolution: "480p", seconds: m.seconds.min });
   assert.equal(r.body.content[1].role, "first_frame");

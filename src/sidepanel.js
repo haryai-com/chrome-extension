@@ -128,8 +128,8 @@ function setMode(mode, { keepPrompt = false } = {}) {
   render();
 }
 
-// The presets the picked model takes: a model that takes the image only as a
-// first frame drops the reference presets and the reference option.
+// The presets the picked model takes: a model that takes no reference images
+// drops the reference presets and the reference option.
 function presets() {
   if (state.mode !== "video" || !framesOnly(videoModel())) return PRESETS[state.mode];
   return PRESETS.video.filter((p) => p.role !== "reference_image");

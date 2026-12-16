@@ -120,9 +120,9 @@ export function gptImageSize(size, w, h) {
 /** How a video model is called: its card's `api`, ModelArk's by default. */
 export const apiOf = (m) => m.api || "ark";
 
-/** A model behind the gateway's compatibility layer over its own API (its
- *  card has `nativeApi`) takes the image as a first frame only. */
-export const framesOnly = (m) => !!m?.nativeApi;
+/** A model whose card takes no reference images (references.image 0, as
+ *  Kling) takes the picked image as a first frame only. */
+export const framesOnly = (m) => !!m?.references && !(m.references.image > 0);
 
 /**
  * The submit request for one image-to-video job.

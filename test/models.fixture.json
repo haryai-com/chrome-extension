@@ -175,7 +175,7 @@
    },
    "references": {
     "audio": 0,
-    "image": 2,
+    "image": 0,
     "seconds": 0,
     "video": 0
    },
@@ -1421,7 +1421,7 @@
    },
    "references": {
     "audio": 0,
-    "image": 2,
+    "image": 0,
     "seconds": 0,
     "video": 0
    },

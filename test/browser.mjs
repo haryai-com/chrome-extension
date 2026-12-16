@@ -69,7 +69,7 @@ ok((await panel.$eval("#vRole", (s) => s.value)) === "reference_image" && (await
 await panel.selectOption("#vModel", { label: "HappyWan" });
 const hw = await panel.$$eval("#vSec option", (o) => [o[0].value, o.at(-1).value]);
 ok(hw.join() === "2,45", `HappyWan seconds from data: ${hw}`);
-const framesOnly = models.find((m) => m.nativeApi);
+const framesOnly = models.find((m) => m.references && !m.references.image);
 if (framesOnly) {
   await panel.selectOption("#vModel", framesOnly.id);
   const chips = await panel.$$eval("#presets button", (b) => b.length);
