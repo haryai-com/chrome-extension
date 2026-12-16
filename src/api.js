@@ -150,7 +150,7 @@ export function videoRequest(m, { prompt, image, width, height, role = "first_fr
       duration: seconds,
       resolution,
       ratio,
-      generate_audio: !!audio,
+      generate_audio: m.audio === "always" || !!audio,
     },
   };
 }
