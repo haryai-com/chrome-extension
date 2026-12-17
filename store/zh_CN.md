@@ -23,7 +23,7 @@ AI 修图
 视频：Seedance、HappyWan和Kling。图片：Seedream、Nano Banana和GPT-Image。插件只显示你的 key 能用的模型，生成之前会先告诉你这条视频或这张图要花多少钱。
 
 怎么开始
-1. 在 https://haryai.com/zh/signup 注册 HaryAI 账户并验证邮箱，就能拿到 $0.35 的体验余额。
+1. 在 https://haryai.com/zh/signup 注册 HaryAI 账户并验证邮箱。
 2. 在账户页复制 key，粘贴到插件的设置里。
 3. 右键点击一张图片。
 

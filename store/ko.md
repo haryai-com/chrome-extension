@@ -23,7 +23,7 @@ AI 사진 편집
 영상: Seedance, HappyWan 및 Kling. 이미지: Seedream, Nano Banana 및 GPT-Image. 내 키로 쓸 수 있는 모델이 보이고, 만들기 전에 영상 한 편, 이미지 한 장의 가격을 먼저 확인할 수 있어요.
 
 시작하는 방법
-1. https://haryai.com/ko/signup 에서 HaryAI 계정을 만들고 이메일을 인증하면 체험 잔액 $0.35를 드려요.
+1. https://haryai.com/ko/signup 에서 HaryAI 계정을 만들고 이메일을 인증해요.
 2. 대시보드에서 키를 복사해 확장 프로그램 설정에 붙여 넣으세요.
 3. 이미지를 오른쪽 클릭하세요.
 

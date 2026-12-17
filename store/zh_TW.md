@@ -23,7 +23,7 @@ AI 修圖
 影片：Seedance、HappyWan和Kling。圖片：Seedream、Nano Banana和GPT-Image。擴充功能只會顯示你的 key 能用的模型，生成之前會先告訴你這支影片或這張圖要花多少錢。
 
 如何開始
-1. 在 https://haryai.com/zh-hk/signup 建立 HaryAI 帳號並驗證電子郵件，就能獲得 $0.35 的試用餘額。
+1. 在 https://haryai.com/zh-hk/signup 建立 HaryAI 帳號並驗證電子郵件。
 2. 在帳號頁複製 key，貼到擴充功能的設定裡。
 3. 對一張圖片按右鍵。
 

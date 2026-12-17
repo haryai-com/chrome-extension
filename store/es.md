@@ -23,7 +23,7 @@ MODELOS
 Video: Seedance, HappyWan y Kling. Imágenes: Seedream, Nano Banana y GPT-Image. Ves los modelos que tu clave puede usar y el precio de cada video o imagen antes de crearlo.
 
 CÓMO EMPEZAR
-1. Crea una cuenta de HaryAI en https://haryai.com/es/signup y verifica tu correo: recibes $0.35 de saldo para probar.
+1. Crea una cuenta de HaryAI en https://haryai.com/es/signup y verifica tu correo.
 2. Copia tu clave desde tu Panel y pégala en los ajustes de la extensión.
 3. Haz clic derecho en una imagen.
 

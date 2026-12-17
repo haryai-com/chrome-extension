@@ -23,7 +23,7 @@ AIで画像編集
 動画：Seedance、HappyWan、Kling。画像：Seedream、Nano Banana、GPT-Image。お持ちのキーで使えるモデルが表示され、作る前に1本・1枚ごとの料金がわかります。
 
 はじめ方
-1. https://haryai.com/ja/signup で HaryAI のアカウントを作成し、メールを認証すると、お試し用の残高 $0.35 がもらえます。
+1. https://haryai.com/ja/signup で HaryAI のアカウントを作成し、メールを認証します。
 2. ダッシュボードでキーをコピーし、拡張機能の設定に貼り付けます。
 3. 画像を右クリックします。
 

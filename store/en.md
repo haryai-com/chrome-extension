@@ -23,7 +23,7 @@ MODELS
 Video: Seedance, HappyWan, and Kling. Images: Seedream, Nano Banana, and GPT-Image. You see the models your key can use, and the price of each video or image before you make it.
 
 HOW TO START
-1. Create a HaryAI account at https://haryai.com/en/signup and verify your email: you get $0.35 of balance to try.
+1. Create a HaryAI account at https://haryai.com/en/signup and verify your email.
 2. Copy your key from your dashboard and paste it in the extension's settings.
 3. Right-click an image.
 
